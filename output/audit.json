@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-11-24T21:46:15.095962",
+ "generated": "2026-12-02T09:50:15.108510",
  "weeks": [
   {
    "week": 1,
@@ -3300,6 +3300,246 @@
     "n": 22,
     "model_logloss": 1.3381,
     "naive_logloss": 1.3487
+   }
+  },
+  {
+   "week": 12,
+   "punts": {
+    "rows": [
+     {
+      "game": "NO @ CIN",
+      "model": 6.405,
+      "actual": 5,
+      "naive": 7.74
+     },
+     {
+      "game": "BAL @ HOU",
+      "model": 7.91,
+      "actual": 8,
+      "naive": 7.74
+     },
+     {
+      "game": "NYG @ IND",
+      "model": 8.05,
+      "actual": 8,
+      "naive": 7.74
+     },
+     {
+      "game": "TEN @ JAX",
+      "model": 6.954,
+      "actual": 3,
+      "naive": 7.74
+     },
+     {
+      "game": "NYJ @ MIA",
+      "model": 8.205,
+      "actual": 13,
+      "naive": 7.74
+     },
+     {
+      "game": "ATL @ MIN",
+      "model": 8.179,
+      "actual": 6,
+      "naive": 7.74
+     },
+     {
+      "game": "NE @ LAC",
+      "model": 9.082,
+      "actual": 10,
+      "naive": 7.74
+     },
+     {
+      "game": "WAS @ ARI",
+      "model": 7.635,
+      "actual": 8,
+      "naive": 7.74
+     },
+     {
+      "game": "SEA @ SF",
+      "model": 7.414,
+      "actual": 11,
+      "naive": 7.74
+     },
+     {
+      "game": "LV @ CLE",
+      "model": 9.443,
+      "actual": 12,
+      "naive": 7.74
+     }
+    ],
+    "model_mae": 1.99,
+    "naive_mae": 2.504
+   },
+   "kicks": {
+    "rows": [
+     {
+      "game": "NO @ CIN",
+      "team": "NO",
+      "kicker": "C.Smyth",
+      "model": 6.787,
+      "actual": 3,
+      "naive": 7.31
+     },
+     {
+      "game": "NO @ CIN",
+      "team": "CIN",
+      "kicker": "E.McPherson",
+      "model": 7.893,
+      "actual": 7,
+      "naive": 7.31
+     },
+     {
+      "game": "BAL @ HOU",
+      "team": "BAL",
+      "kicker": "R.Patterson",
+      "model": 7.329,
+      "actual": 11,
+      "naive": 7.31
+     },
+     {
+      "game": "BAL @ HOU",
+      "team": "HOU",
+      "kicker": "K.Fairbairn",
+      "model": 9.796,
+      "actual": 14,
+      "naive": 7.31
+     },
+     {
+      "game": "NYG @ IND",
+      "team": "NYG",
+      "kicker": "D.Zvada",
+      "model": 6.963,
+      "actual": 10,
+      "naive": 7.31
+     },
+     {
+      "game": "NYG @ IND",
+      "team": "IND",
+      "kicker": "S.Shrader",
+      "model": 7.895,
+      "actual": 12,
+      "naive": 7.31
+     },
+     {
+      "game": "TEN @ JAX",
+      "team": "TEN",
+      "kicker": "J.Slye",
+      "model": 6.225,
+      "actual": 8,
+      "naive": 7.31
+     },
+     {
+      "game": "TEN @ JAX",
+      "team": "JAX",
+      "kicker": "C.Little",
+      "model": 9.278,
+      "actual": 13,
+      "naive": 7.31
+     },
+     {
+      "game": "NYJ @ MIA",
+      "team": "NYJ",
+      "kicker": "J.Sanders",
+      "model": 8.096,
+      "actual": 11,
+      "naive": 7.31
+     },
+     {
+      "game": "NYJ @ MIA",
+      "team": "MIA",
+      "kicker": "D.Carlson",
+      "model": 6.311,
+      "actual": 6,
+      "naive": 7.31
+     },
+     {
+      "game": "ATL @ MIN",
+      "team": "ATL",
+      "kicker": "J.Moody",
+      "model": 6.68,
+      "actual": 2,
+      "naive": 7.31
+     },
+     {
+      "game": "ATL @ MIN",
+      "team": "MIN",
+      "kicker": "W.Reichard",
+      "model": 8.479,
+      "actual": 4,
+      "naive": 7.31
+     },
+     {
+      "game": "NE @ LAC",
+      "team": "NE",
+      "kicker": "A.Borregales",
+      "model": 6.197,
+      "actual": 5,
+      "naive": 7.31
+     },
+     {
+      "game": "NE @ LAC",
+      "team": "LAC",
+      "kicker": "C.Dicker",
+      "model": 7.447,
+      "actual": 4,
+      "naive": 7.31
+     },
+     {
+      "game": "WAS @ ARI",
+      "team": "WAS",
+      "kicker": "D.Stevens",
+      "model": 7.853,
+      "actual": 9,
+      "naive": 7.31
+     },
+     {
+      "game": "WAS @ ARI",
+      "team": "ARI",
+      "kicker": "C.Ryland",
+      "model": 6.783,
+      "actual": 5,
+      "naive": 7.31
+     },
+     {
+      "game": "SEA @ SF",
+      "team": "SEA",
+      "kicker": "J.Myers",
+      "model": 7.815,
+      "actual": 5,
+      "naive": 7.31
+     },
+     {
+      "game": "SEA @ SF",
+      "team": "SF",
+      "kicker": "E.Pineiro",
+      "model": 6.511,
+      "actual": 8,
+      "naive": 7.31
+     },
+     {
+      "game": "LV @ CLE",
+      "team": "LV",
+      "kicker": "M.Gay",
+      "model": 5.77,
+      "actual": 10,
+      "naive": 7.31
+     },
+     {
+      "game": "LV @ CLE",
+      "team": "CLE",
+      "kicker": "A.Szmyt",
+      "model": 6.213,
+      "actual": 7,
+      "naive": 7.31
+     }
+    ],
+    "model_mae": 2.723,
+    "naive_mae": 2.9
+   },
+   "drive": {
+    "n": 20,
+    "model_logloss": 1.1616,
+    "naive_logloss": 1.1897
    }
   }
  ]

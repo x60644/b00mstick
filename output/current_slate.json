@@ -1,135 +1,608 @@
 {
  "season": 2026,
- "week": 12,
- "asof_week": 13,
- "generated": "2026-11-29T22:13:16.478378",
+ "week": 13,
+ "asof_week": 14,
+ "generated": "2026-12-05T11:22:12.493165",
  "games": [
   {
-   "game_id": "2026_12_NO_CIN",
-   "gameday": "2026-11-29",
+   "game_id": "2026_13_DET_ATL",
+   "gameday": "2026-12-06",
    "gametime": "13:00",
-   "home": "CIN",
-   "away": "NO",
-   "roof": "outdoors",
-   "wind_mph": 9.8,
+   "home": "ATL",
+   "away": "DET",
+   "roof": "nan",
+   "wind_mph": 0.0,
    "wind_flag": 0,
    "lines": {
-    "spread_line": 9.5,
-    "total_line": 47.5,
-    "home_tt": 28.5,
-    "away_tt": 19.0
+    "spread_line": -6.5,
+    "total_line": 53.5,
+    "home_tt": 23.5,
+    "away_tt": 30.0
    },
    "drive": {
     "home": {
-     "TD": 0.297,
-     "FG": 0.1909,
-     "PUNT": 0.4201,
-     "OTHER": 0.092
+     "TD": 0.2398,
+     "FG": 0.2084,
+     "PUNT": 0.4184,
+     "OTHER": 0.1333
     },
     "away": {
-     "TD": 0.216,
-     "FG": 0.1837,
-     "PUNT": 0.4383,
-     "OTHER": 0.1621
+     "TD": 0.2723,
+     "FG": 0.2113,
+     "PUNT": 0.4003,
+     "OTHER": 0.1161
     }
    },
    "punts": {
     "home": {
-     "mean": 3.194,
-     "tt_slope": -0.0655,
+     "mean": 3.056,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 0.939,
-      "opp_f": 0.971,
+      "lg": 3.76,
+      "team_f": 0.978,
+      "opp_f": 0.993,
       "mean_tot": 44.7,
-      "tot_adj": -0.18,
+      "tot_adj": -0.59,
       "wind_adj": -0.0
      }
     },
     "away": {
-     "mean": 3.211,
-     "tt_slope": -0.0655,
+     "mean": 2.567,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 1.006,
-      "opp_f": 0.885,
+      "lg": 3.76,
+      "team_f": 0.886,
+      "opp_f": 0.981,
       "mean_tot": 44.7,
-      "tot_adj": -0.18,
+      "tot_adj": -0.59,
       "wind_adj": -0.0
      }
     },
-    "game_mean": 6.405
+    "game_mean": 5.623
    },
    "kickers": {
     "home": {
-     "name": "E.McPherson",
-     "full_name": "Evan McPherson",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t6fs7i54i4n7xjiayoz0",
-     "team_games": 11,
-     "new": false,
-     "mean": 7.893,
-     "tt_base": 28.5,
-     "tt_slope": 0.1276,
+     "name": "J.Moody",
+     "full_name": "Jake Moody",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gqbsbsxlmlqlfxnipitu",
+     "team_games": 2,
+     "new": true,
+     "mean": 7.443,
+     "tt_base": 23.5,
+     "tt_slope": 0.1271,
      "dist": {
-      "0": 0.0052,
-      "1": 0.0192,
-      "2": 0.0308,
-      "3": 0.0499,
-      "4": 0.0711,
-      "5": 0.103,
-      "6": 0.1162,
-      "7": 0.103,
-      "8": 0.103,
-      "9": 0.0978,
-      "10": 0.0799,
-      "11": 0.0715,
-      "12": 0.0419,
-      "13": 0.0383,
-      "14": 0.0252,
-      "15": 0.0172,
-      "16": 0.0128,
-      "17": 0.0072,
-      "18": 0.004,
-      "19": 0.0016,
-      "21": 0.0012
+      "0": 0.0099,
+      "1": 0.0246,
+      "2": 0.0409,
+      "3": 0.0608,
+      "4": 0.0843,
+      "5": 0.1089,
+      "6": 0.1113,
+      "7": 0.1033,
+      "8": 0.0986,
+      "9": 0.0934,
+      "10": 0.0759,
+      "11": 0.0596,
+      "12": 0.0413,
+      "13": 0.0318,
+      "14": 0.0203,
+      "15": 0.0147,
+      "16": 0.0115,
+      "17": 0.0044,
+      "18": 0.0028,
+      "19": 0.0004,
+      "20": 0.0008,
+      "21": 0.0004
      },
      "why": {
-      "fga": 1.76,
-      "xpa": 3.4,
-      "fg_pct": 0.876,
-      "xp_pct": 0.96,
-      "t_fga": 1.82,
+      "fga": 2.12,
+      "xpa": 2.3,
+      "fg_pct": 0.823,
+      "xp_pct": 0.965,
+      "t_fga": 2.09,
       "lg_fga": 2.06,
       "wind_pct": 1.0
      }
     },
     "away": {
+     "name": "J.Bates",
+     "full_name": "Jake Bates",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/umhfee7ax7r8gjdt8okb",
+     "team_games": 11,
+     "new": false,
+     "mean": 8.461,
+     "tt_base": 30.0,
+     "tt_slope": 0.1272,
+     "dist": {
+      "0": 0.0032,
+      "1": 0.0064,
+      "2": 0.0242,
+      "3": 0.0405,
+      "4": 0.06,
+      "5": 0.0855,
+      "6": 0.1081,
+      "7": 0.1101,
+      "8": 0.1045,
+      "9": 0.0986,
+      "10": 0.0934,
+      "11": 0.0767,
+      "12": 0.0596,
+      "13": 0.0421,
+      "14": 0.031,
+      "15": 0.0203,
+      "16": 0.0147,
+      "17": 0.0123,
+      "18": 0.0044,
+      "19": 0.0028,
+      "20": 0.0004,
+      "21": 0.0008,
+      "22": 0.0004
+     },
+     "why": {
+      "fga": 1.88,
+      "xpa": 3.76,
+      "fg_pct": 0.859,
+      "xp_pct": 0.965,
+      "t_fga": 1.91,
+      "lg_fga": 2.06,
+      "wind_pct": 1.0
+     }
+    }
+   },
+   "punters": {
+    "home": {
+     "name": "J.Bailey",
+     "full_name": "Jake Bailey",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/a6kyra3lxgf96rrotpi3",
+     "team_games": 11,
+     "new": false
+    },
+    "away": {
+     "name": "J.Fox",
+     "full_name": "Jack Fox",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iwfepgslxhtx236z6faz",
+     "team_games": 11,
+     "new": false
+    }
+   },
+   "overrides_applied": [],
+   "coaches": {
+    "home_hc": "Kevin Stefanski",
+    "away_hc": "Dan Campbell",
+    "home_pc": "Tommy Rees",
+    "away_pc": "Drew Petzing",
+    "home_new_pc": true,
+    "away_new_pc": true,
+    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/falcons/hive6yboznqujosi0t6a.jpg",
+    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/lions/wnlvnnw7pr8bcdf8yt7f.jpg",
+    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/falcons/basdki1ygra8efjkn2dl.jpg",
+    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/lions/wgkudg3q55jwroxbagfq.jpg"
+   }
+  },
+  {
+   "game_id": "2026_13_JAX_CHI",
+   "gameday": "2026-12-06",
+   "gametime": "13:00",
+   "home": "CHI",
+   "away": "JAX",
+   "roof": "outdoors",
+   "wind_mph": 20.4,
+   "wind_flag": 1,
+   "lines": {
+    "spread_line": 3.0,
+    "total_line": 43.5,
+    "home_tt": 23.25,
+    "away_tt": 20.25
+   },
+   "drive": {
+    "home": {
+     "TD": 0.2327,
+     "FG": 0.2025,
+     "PUNT": 0.4093,
+     "OTHER": 0.1555
+    },
+    "away": {
+     "TD": 0.2342,
+     "FG": 0.1824,
+     "PUNT": 0.4501,
+     "OTHER": 0.1333
+    }
+   },
+   "punts": {
+    "home": {
+     "mean": 3.067,
+     "tt_slope": -0.067,
+     "why": {
+      "lg": 3.76,
+      "team_f": 0.951,
+      "opp_f": 0.963,
+      "mean_tot": 44.7,
+      "tot_adj": 0.08,
+      "wind_adj": -0.43
+     }
+    },
+    "away": {
+     "mean": 3.076,
+     "tt_slope": -0.067,
+     "why": {
+      "lg": 3.76,
+      "team_f": 0.938,
+      "opp_f": 0.984,
+      "mean_tot": 44.7,
+      "tot_adj": 0.08,
+      "wind_adj": -0.43
+     }
+    },
+    "game_mean": 6.143
+   },
+   "kickers": {
+    "home": {
+     "name": "C.Santos",
+     "full_name": "Cairo Santos",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vtk4cn0bfnqv0cnh79an",
+     "team_games": 11,
+     "new": false,
+     "mean": 6.758,
+     "tt_base": 23.25,
+     "tt_slope": 0.1277,
+     "dist": {
+      "0": 0.0278,
+      "1": 0.033,
+      "2": 0.0548,
+      "3": 0.0759,
+      "4": 0.1025,
+      "5": 0.1129,
+      "6": 0.1033,
+      "7": 0.1017,
+      "8": 0.0954,
+      "9": 0.0823,
+      "10": 0.068,
+      "11": 0.0425,
+      "12": 0.035,
+      "13": 0.0234,
+      "14": 0.0175,
+      "15": 0.0103,
+      "16": 0.0083,
+      "17": 0.0032,
+      "18": 0.0008,
+      "20": 0.0012
+     },
+     "why": {
+      "fga": 1.8,
+      "xpa": 2.52,
+      "fg_pct": 0.841,
+      "xp_pct": 0.97,
+      "t_fga": 2.05,
+      "lg_fga": 2.06,
+      "wind_pct": 0.95
+     }
+    },
+    "away": {
+     "name": "C.Little",
+     "full_name": "Cam Little",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mc9goepr7mglrx6ek1fi",
+     "team_games": 11,
+     "new": false,
+     "mean": 6.999,
+     "tt_base": 20.25,
+     "tt_slope": 0.1283,
+     "dist": {
+      "0": 0.0211,
+      "1": 0.0274,
+      "2": 0.0501,
+      "3": 0.0696,
+      "4": 0.097,
+      "5": 0.1157,
+      "6": 0.1081,
+      "7": 0.1014,
+      "8": 0.0962,
+      "9": 0.0847,
+      "10": 0.0739,
+      "11": 0.0453,
+      "12": 0.0366,
+      "13": 0.0274,
+      "14": 0.0179,
+      "15": 0.0131,
+      "16": 0.0068,
+      "17": 0.0048,
+      "18": 0.002,
+      "20": 0.0012
+     },
+     "why": {
+      "fga": 1.9,
+      "xpa": 2.2,
+      "fg_pct": 0.898,
+      "xp_pct": 0.974,
+      "t_fga": 2.13,
+      "lg_fga": 2.06,
+      "wind_pct": 0.95
+     }
+    }
+   },
+   "punters": {
+    "home": {
+     "name": "T.Taylor",
+     "full_name": "Tory Taylor",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iyfrn9i3h42d9dukskzn",
+     "team_games": 10,
+     "new": false
+    },
+    "away": {
+     "name": "L.Cooke",
+     "full_name": "Logan Cooke",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qy2pmeevxy1jndpdq1ai",
+     "team_games": 11,
+     "new": false
+    }
+   },
+   "overrides_applied": [],
+   "coaches": {
+    "home_hc": "Ben Johnson",
+    "away_hc": "Liam Coen",
+    "home_pc": "Ben Johnson",
+    "away_pc": "Liam Coen",
+    "home_new_pc": false,
+    "away_new_pc": false,
+    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/v1737572263/bears/bexkjvilhtogegqjqfjx.jpg",
+    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/jaguars/flrzd3amfwdd3ga71dag.jpg",
+    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/v1737572263/bears/bexkjvilhtogegqjqfjx.jpg",
+    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/jaguars/flrzd3amfwdd3ga71dag.jpg"
+   }
+  },
+  {
+   "game_id": "2026_13_CIN_CLE",
+   "gameday": "2026-12-06",
+   "gametime": "13:00",
+   "home": "CLE",
+   "away": "CIN",
+   "roof": "outdoors",
+   "wind_mph": 21.7,
+   "wind_flag": 1,
+   "lines": {
+    "spread_line": -7.0,
+    "total_line": 40.5,
+    "home_tt": 16.75,
+    "away_tt": 23.75
+   },
+   "drive": {
+    "home": {
+     "TD": 0.2426,
+     "FG": 0.1488,
+     "PUNT": 0.4609,
+     "OTHER": 0.1477
+    },
+    "away": {
+     "TD": 0.2914,
+     "FG": 0.1868,
+     "PUNT": 0.431,
+     "OTHER": 0.0909
+    }
+   },
+   "punts": {
+    "home": {
+     "mean": 4.355,
+     "tt_slope": -0.067,
+     "why": {
+      "lg": 3.76,
+      "team_f": 1.25,
+      "opp_f": 0.884,
+      "mean_tot": 44.7,
+      "tot_adj": 0.28,
+      "wind_adj": -0.43
+     }
+    },
+    "away": {
+     "mean": 3.992,
+     "tt_slope": -0.067,
+     "why": {
+      "lg": 3.76,
+      "team_f": 0.938,
+      "opp_f": 1.212,
+      "mean_tot": 44.7,
+      "tot_adj": 0.28,
+      "wind_adj": -0.43
+     }
+    },
+    "game_mean": 8.347
+   },
+   "kickers": {
+    "home": {
+     "name": "A.Szmyt",
+     "full_name": "Andre Szmyt",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tkah6glpysuyq2a54gts",
+     "team_games": 11,
+     "new": false,
+     "mean": 5.566,
+     "tt_base": 16.75,
+     "tt_slope": 0.1255,
+     "dist": {
+      "0": 0.0688,
+      "1": 0.0604,
+      "2": 0.0795,
+      "3": 0.1065,
+      "4": 0.1121,
+      "5": 0.1061,
+      "6": 0.0994,
+      "7": 0.0946,
+      "8": 0.0771,
+      "9": 0.0636,
+      "10": 0.0401,
+      "11": 0.0334,
+      "12": 0.0203,
+      "13": 0.0155,
+      "14": 0.0131,
+      "15": 0.0052,
+      "16": 0.0024,
+      "17": 0.0008,
+      "18": 0.0004,
+      "19": 0.0008
+     },
+     "why": {
+      "fga": 1.75,
+      "xpa": 1.27,
+      "fg_pct": 0.876,
+      "xp_pct": 0.952,
+      "t_fga": 2.01,
+      "lg_fga": 2.06,
+      "wind_pct": 0.95
+     }
+    },
+    "away": {
+     "name": "E.McPherson",
+     "full_name": "Evan McPherson",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t6fs7i54i4n7xjiayoz0",
+     "team_games": 11,
+     "new": false,
+     "mean": 6.413,
+     "tt_base": 23.75,
+     "tt_slope": 0.1265,
+     "dist": {
+      "0": 0.035,
+      "1": 0.0429,
+      "2": 0.0604,
+      "3": 0.0843,
+      "4": 0.1117,
+      "5": 0.1085,
+      "6": 0.1029,
+      "7": 0.0986,
+      "8": 0.0942,
+      "9": 0.0751,
+      "10": 0.0592,
+      "11": 0.0409,
+      "12": 0.031,
+      "13": 0.0207,
+      "14": 0.0147,
+      "15": 0.0111,
+      "16": 0.0044,
+      "17": 0.0032,
+      "19": 0.0008,
+      "20": 0.0004
+     },
+     "why": {
+      "fga": 1.5,
+      "xpa": 2.79,
+      "fg_pct": 0.876,
+      "xp_pct": 0.96,
+      "t_fga": 1.81,
+      "lg_fga": 2.06,
+      "wind_pct": 0.95
+     }
+    }
+   },
+   "punters": {
+    "home": {
+     "name": "C.Bojorquez",
+     "full_name": "Corey Bojorquez",
+     "headshot": "https://static.www.nfl.com/image/private/f_auto,q_auto/league/eiuli9dmspe6d4cwwa00",
+     "team_games": 11,
+     "new": false
+    },
+    "away": {
+     "name": "R.Rehkow",
+     "full_name": "Ryan Rehkow",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c0eiplwe2c9m46zhmcq8",
+     "team_games": 11,
+     "new": false
+    }
+   },
+   "overrides_applied": [],
+   "coaches": {
+    "home_hc": "Todd Monken",
+    "away_hc": "Zac Taylor",
+    "home_pc": "Todd Monken",
+    "away_pc": "Zac Taylor",
+    "home_new_pc": true,
+    "away_new_pc": false,
+    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/browns/dapfplbazypojjh9s9qc.jpg",
+    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/bengals/auyolyq5eqipvfgpeq5h.jpg",
+    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/browns/dapfplbazypojjh9s9qc.jpg",
+    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/bengals/auyolyq5eqipvfgpeq5h.jpg"
+   }
+  },
+  {
+   "game_id": "2026_13_GB_NO",
+   "gameday": "2026-12-06",
+   "gametime": "13:00",
+   "home": "NO",
+   "away": "GB",
+   "roof": "dome",
+   "wind_mph": 0.0,
+   "wind_flag": 0,
+   "lines": {
+    "spread_line": -5.5,
+    "total_line": 43.5,
+    "home_tt": 19.0,
+    "away_tt": 24.5
+   },
+   "drive": {
+    "home": {
+     "TD": 0.1776,
+     "FG": 0.1914,
+     "PUNT": 0.4616,
+     "OTHER": 0.1694
+    },
+    "away": {
+     "TD": 0.2588,
+     "FG": 0.209,
+     "PUNT": 0.395,
+     "OTHER": 0.1372
+    }
+   },
+   "punts": {
+    "home": {
+     "mean": 3.725,
+     "tt_slope": -0.067,
+     "why": {
+      "lg": 3.76,
+      "team_f": 1.005,
+      "opp_f": 0.955,
+      "mean_tot": 44.7,
+      "tot_adj": 0.08,
+      "wind_adj": -0.0
+     }
+    },
+    "away": {
+     "mean": 3.448,
+     "tt_slope": -0.067,
+     "why": {
+      "lg": 3.76,
+      "team_f": 0.937,
+      "opp_f": 0.97,
+      "mean_tot": 44.7,
+      "tot_adj": 0.08,
+      "wind_adj": -0.0
+     }
+    },
+    "game_mean": 7.173
+   },
+   "kickers": {
+    "home": {
      "name": "C.Smyth",
      "full_name": "Charlie Smyth",
      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fim3qvizom5q4y8uk6nf",
      "team_games": 4,
      "new": false,
-     "mean": 6.787,
+     "mean": 6.785,
      "tt_base": 19.0,
-     "tt_slope": 0.1295,
+     "tt_slope": 0.1285,
      "dist": {
-      "0": 0.0276,
-      "1": 0.0323,
-      "2": 0.0535,
-      "3": 0.0759,
-      "4": 0.1022,
-      "5": 0.115,
-      "6": 0.1058,
-      "7": 0.0986,
-      "8": 0.0962,
-      "9": 0.0811,
-      "10": 0.0679,
-      "11": 0.0419,
-      "12": 0.0359,
-      "13": 0.0244,
-      "14": 0.0176,
-      "15": 0.0116,
-      "16": 0.0072,
+      "0": 0.0258,
+      "1": 0.033,
+      "2": 0.0552,
+      "3": 0.0735,
+      "4": 0.1041,
+      "5": 0.1137,
+      "6": 0.1017,
+      "7": 0.1025,
+      "8": 0.0966,
+      "9": 0.0807,
+      "10": 0.07,
+      "11": 0.0421,
+      "12": 0.0354,
+      "13": 0.0234,
+      "14": 0.0179,
+      "15": 0.0103,
+      "16": 0.0087,
       "17": 0.0032,
       "18": 0.0008,
       "20": 0.0012
@@ -137,353 +610,222 @@
      "why": {
       "fga": 2.12,
       "xpa": 1.72,
-      "fg_pct": 0.805,
+      "fg_pct": 0.804,
       "xp_pct": 0.976,
       "t_fga": 2.1,
       "lg_fga": 2.06,
       "wind_pct": 1.0
      }
+    },
+    "away": {
+     "name": "T.Smack",
+     "full_name": "Trey Smack",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zierx6p09ilfe0o0ckj7",
+     "team_games": 11,
+     "new": false,
+     "mean": 7.235,
+     "tt_base": 24.5,
+     "tt_slope": 0.1198,
+     "dist": {
+      "0": 0.0151,
+      "1": 0.0266,
+      "2": 0.0449,
+      "3": 0.0652,
+      "4": 0.0894,
+      "5": 0.1129,
+      "6": 0.1097,
+      "7": 0.101,
+      "8": 0.1002,
+      "9": 0.0886,
+      "10": 0.0747,
+      "11": 0.0525,
+      "12": 0.0374,
+      "13": 0.0302,
+      "14": 0.0191,
+      "15": 0.0155,
+      "16": 0.0087,
+      "17": 0.0048,
+      "18": 0.0024,
+      "20": 0.0012
+     },
+     "why": {
+      "fga": 2.07,
+      "xpa": 2.62,
+      "fg_pct": 0.782,
+      "xp_pct": 0.909,
+      "t_fga": 2.06,
+      "lg_fga": 2.06,
+      "wind_pct": 1.0
+     }
     }
    },
    "punters": {
     "home": {
-     "name": "R.Rehkow",
-     "full_name": "Ryan Rehkow",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c0eiplwe2c9m46zhmcq8",
-     "team_games": 11,
-     "new": false
-    },
-    "away": {
      "name": "R.Wright",
      "full_name": "Ryan Wright",
      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/o1ag10lrehz79uqdrmgq",
      "team_games": 11,
      "new": false
+    },
+    "away": {
+     "name": "D.Whelan",
+     "full_name": "Daniel Whelan",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sbt08fmtztaze2rm3cef",
+     "team_games": 11,
+     "new": false
     }
    },
    "overrides_applied": [],
    "coaches": {
-    "home_hc": "Zac Taylor",
-    "away_hc": "Kellen Moore",
-    "home_pc": "Zac Taylor",
-    "away_pc": "Kellen Moore",
+    "home_hc": "Kellen Moore",
+    "away_hc": "Matt LaFleur",
+    "home_pc": "Kellen Moore",
+    "away_pc": "Matt LaFleur",
     "home_new_pc": false,
     "away_new_pc": false,
-    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/bengals/auyolyq5eqipvfgpeq5h.jpg",
-    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/saints/ahvamdhwedu0nqkumb9h.jpg",
-    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/bengals/auyolyq5eqipvfgpeq5h.jpg",
-    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/saints/ahvamdhwedu0nqkumb9h.jpg"
+    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/saints/ahvamdhwedu0nqkumb9h.jpg",
+    "away_hc_photo": "https://static.clubs.nfl.com/image/private/t_headshot_desktop/f_auto/packers/xyxyorftpjauf43ogpmv.jpg",
+    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/saints/ahvamdhwedu0nqkumb9h.jpg",
+    "away_pc_photo": "https://static.clubs.nfl.com/image/private/t_headshot_desktop/f_auto/packers/xyxyorftpjauf43ogpmv.jpg"
    }
   },
   {
-   "game_id": "2026_12_BAL_HOU",
-   "gameday": "2026-11-29",
+   "game_id": "2026_13_SF_NYG",
+   "gameday": "2026-12-06",
    "gametime": "13:00",
-   "home": "HOU",
-   "away": "BAL",
-   "roof": "closed",
-   "wind_mph": 0.0,
+   "home": "NYG",
+   "away": "SF",
+   "roof": "outdoors",
+   "wind_mph": 8.3,
    "wind_flag": 0,
    "lines": {
-    "spread_line": 6.5,
-    "total_line": 47.5,
-    "home_tt": 27.0,
-    "away_tt": 20.5
+    "spread_line": -6.5,
+    "total_line": 46.5,
+    "home_tt": 20.0,
+    "away_tt": 26.5
    },
    "drive": {
     "home": {
-     "TD": 0.265,
-     "FG": 0.2113,
-     "PUNT": 0.3863,
-     "OTHER": 0.1373
+     "TD": 0.2123,
+     "FG": 0.213,
+     "PUNT": 0.4513,
+     "OTHER": 0.1234
     },
     "away": {
-     "TD": 0.246,
-     "FG": 0.2274,
-     "PUNT": 0.421,
-     "OTHER": 0.1055
+     "TD": 0.2935,
+     "FG": 0.1997,
+     "PUNT": 0.4027,
+     "OTHER": 0.104
     }
    },
    "punts": {
     "home": {
-     "mean": 4.038,
-     "tt_slope": -0.0655,
+     "mean": 3.687,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 1.101,
-      "opp_f": 0.986,
+      "lg": 3.76,
+      "team_f": 1.069,
+      "opp_f": 0.917,
       "mean_tot": 44.7,
-      "tot_adj": -0.18,
+      "tot_adj": -0.12,
       "wind_adj": -0.0
      }
     },
     "away": {
-     "mean": 3.872,
-     "tt_slope": -0.0655,
+     "mean": 3.074,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 0.996,
-      "opp_f": 1.088,
+      "lg": 3.76,
+      "team_f": 0.841,
+      "opp_f": 1.069,
       "mean_tot": 44.7,
-      "tot_adj": -0.18,
+      "tot_adj": -0.12,
       "wind_adj": -0.0
      }
     },
-    "game_mean": 7.91
+    "game_mean": 6.761
    },
    "kickers": {
     "home": {
-     "name": "K.Fairbairn",
-     "full_name": "Ka'imi Fairbairn",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nbrs7doetqydf2rzhjjl",
-     "team_games": 11,
-     "new": false,
-     "mean": 9.796,
-     "tt_base": 27.0,
-     "tt_slope": 0.1306,
-     "dist": {
-      "1": 0.0012,
-      "2": 0.0052,
-      "3": 0.0204,
-      "4": 0.0319,
-      "5": 0.0535,
-      "6": 0.0763,
-      "7": 0.1018,
-      "8": 0.1154,
-      "9": 0.105,
-      "10": 0.0998,
-      "11": 0.0954,
-      "12": 0.0819,
-      "13": 0.0679,
-      "14": 0.0419,
-      "15": 0.0363,
-      "16": 0.024,
-      "17": 0.018,
-      "18": 0.0112,
-      "19": 0.0072,
-      "20": 0.0036,
-      "21": 0.0008,
-      "23": 0.0012
-     },
-     "why": {
-      "fga": 2.59,
-      "xpa": 2.85,
-      "fg_pct": 0.901,
-      "xp_pct": 0.982,
-      "t_fga": 2.46,
-      "lg_fga": 2.06,
-      "wind_pct": 1.0
-     }
-    },
-    "away": {
-     "name": "R.Patterson",
-     "full_name": "Riley Patterson",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qso3kozia1inkthctwpc",
-     "team_games": 3,
-     "new": true,
-     "mean": 7.329,
-     "tt_base": 20.5,
-     "tt_slope": 0.127,
-     "dist": {
-      "0": 0.0136,
-      "1": 0.024,
-      "2": 0.0447,
-      "3": 0.0643,
-      "4": 0.0851,
-      "5": 0.1118,
-      "6": 0.109,
-      "7": 0.1034,
-      "8": 0.097,
-      "9": 0.0919,
-      "10": 0.0775,
-      "11": 0.0559,
-      "12": 0.0375,
-      "13": 0.0308,
-      "14": 0.02,
-      "15": 0.0148,
-      "16": 0.01,
-      "17": 0.0048,
-      "18": 0.0028,
-      "20": 0.0008,
-      "21": 0.0004
-     },
-     "why": {
-      "fga": 2.04,
-      "xpa": 2.2,
-      "fg_pct": 0.854,
-      "xp_pct": 0.956,
-      "t_fga": 2.04,
-      "lg_fga": 2.06,
-      "wind_pct": 1.0
-     }
-    }
-   },
-   "punters": {
-    "home": {
-     "name": "K.Kroeger",
-     "full_name": "Kai Kroeger",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ja9ogixuptmwr0x89f0m",
-     "team_games": 11,
-     "new": false
-    },
-    "away": {
-     "name": "R.Eckley",
-     "full_name": "Ryan Eckley",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tnfndcjg7g14q1mscr5e",
-     "team_games": 12,
-     "new": false
-    }
-   },
-   "overrides_applied": [],
-   "coaches": {
-    "home_hc": "DeMeco Ryans",
-    "away_hc": "Jesse Minter",
-    "home_pc": "Nick Caley",
-    "away_pc": "Declan Doyle",
-    "home_new_pc": false,
-    "away_new_pc": true,
-    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_png/texans/gzddlomivbtyuftuzrdi.png",
-    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/ravens/gw6jtyywierbagxzidnp.jpg",
-    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_png/texans/mfe89ryblg2qawelwnfa.png",
-    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/ravens/kfl3lvkzgczyqlwohgci.jpg"
-   }
-  },
-  {
-   "game_id": "2026_12_NYG_IND",
-   "gameday": "2026-11-29",
-   "gametime": "13:00",
-   "home": "IND",
-   "away": "NYG",
-   "roof": "closed",
-   "wind_mph": 0.0,
-   "wind_flag": 0,
-   "lines": {
-    "spread_line": -4.5,
-    "total_line": 41.5,
-    "home_tt": 18.5,
-    "away_tt": 23.0
-   },
-   "drive": {
-    "home": {
-     "TD": 0.2648,
-     "FG": 0.2073,
-     "PUNT": 0.3808,
-     "OTHER": 0.1471
-    },
-    "away": {
-     "TD": 0.2159,
-     "FG": 0.2127,
-     "PUNT": 0.4267,
-     "OTHER": 0.1446
-    }
-   },
-   "punts": {
-    "home": {
-     "mean": 3.924,
-     "tt_slope": -0.0655,
-     "why": {
-      "lg": 3.75,
-      "team_f": 0.942,
-      "opp_f": 1.071,
-      "mean_tot": 44.7,
-      "tot_adj": 0.21,
-      "wind_adj": -0.0
-     }
-    },
-    "away": {
-     "mean": 4.126,
-     "tt_slope": -0.0655,
-     "why": {
-      "lg": 3.75,
-      "team_f": 1.07,
-      "opp_f": 0.945,
-      "mean_tot": 44.7,
-      "tot_adj": 0.21,
-      "wind_adj": -0.0
-     }
-    },
-    "game_mean": 8.05
-   },
-   "kickers": {
-    "home": {
-     "name": "S.Shrader",
-     "full_name": "Spencer Shrader",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mcx5vyj1iisuezfvswmc",
-     "team_games": 12,
-     "new": false,
-     "mean": 7.895,
-     "tt_base": 18.5,
-     "tt_slope": 0.1283,
-     "dist": {
-      "0": 0.0052,
-      "1": 0.0192,
-      "2": 0.0308,
-      "3": 0.0495,
-      "4": 0.0715,
-      "5": 0.103,
-      "6": 0.1162,
-      "7": 0.1026,
-      "8": 0.1034,
-      "9": 0.0978,
-      "10": 0.0799,
-      "11": 0.0715,
-      "12": 0.0419,
-      "13": 0.0379,
-      "14": 0.0256,
-      "15": 0.0172,
-      "16": 0.0128,
-      "17": 0.0072,
-      "18": 0.004,
-      "19": 0.0016,
-      "21": 0.0012
-     },
-     "why": {
-      "fga": 2.37,
-      "xpa": 1.74,
-      "fg_pct": 0.876,
-      "xp_pct": 0.965,
-      "t_fga": 2.29,
-      "lg_fga": 2.06,
-      "wind_pct": 1.0
-     }
-    },
-    "away": {
      "name": "D.Zvada",
      "full_name": "Dominic Zvada",
      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rej45oauer8jysbtwbxm",
      "team_games": 11,
      "new": false,
-     "mean": 6.963,
-     "tt_base": 23.0,
-     "tt_slope": 0.1303,
+     "mean": 6.57,
+     "tt_base": 20.0,
+     "tt_slope": 0.1293,
      "dist": {
-      "0": 0.022,
-      "1": 0.0284,
-      "2": 0.0523,
-      "3": 0.0691,
-      "4": 0.0978,
-      "5": 0.1166,
-      "6": 0.1074,
-      "7": 0.1022,
-      "8": 0.0946,
-      "9": 0.0835,
-      "10": 0.0739,
-      "11": 0.0427,
-      "12": 0.0375,
-      "13": 0.0264,
-      "14": 0.018,
-      "15": 0.0128,
-      "16": 0.008,
-      "17": 0.0036,
-      "18": 0.002,
-      "20": 0.0012
+      "0": 0.0306,
+      "1": 0.0382,
+      "2": 0.0604,
+      "3": 0.0787,
+      "4": 0.1069,
+      "5": 0.1117,
+      "6": 0.1069,
+      "7": 0.0994,
+      "8": 0.0942,
+      "9": 0.0771,
+      "10": 0.064,
+      "11": 0.0401,
+      "12": 0.0326,
+      "13": 0.0211,
+      "14": 0.0155,
+      "15": 0.0131,
+      "16": 0.0052,
+      "17": 0.0024,
+      "18": 0.0008,
+      "19": 0.0004,
+      "20": 0.0008
      },
      "why": {
       "fga": 2.01,
-      "xpa": 2.23,
-      "fg_pct": 0.79,
-      "xp_pct": 0.982,
+      "xpa": 1.84,
+      "fg_pct": 0.789,
+      "xp_pct": 0.983,
       "t_fga": 2.01,
+      "lg_fga": 2.06,
+      "wind_pct": 1.0
+     }
+    },
+    "away": {
+     "name": "E.Pineiro",
+     "full_name": "Eddy Pineiro",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v3vtl2t4dfzkueanjfwc",
+     "team_games": 11,
+     "new": false,
+     "mean": 7.418,
+     "tt_base": 26.5,
+     "tt_slope": 0.1207,
+     "dist": {
+      "0": 0.0103,
+      "1": 0.0242,
+      "2": 0.0433,
+      "3": 0.06,
+      "4": 0.0843,
+      "5": 0.1117,
+      "6": 0.1081,
+      "7": 0.1033,
+      "8": 0.0978,
+      "9": 0.095,
+      "10": 0.0755,
+      "11": 0.0588,
+      "12": 0.0409,
+      "13": 0.0314,
+      "14": 0.0207,
+      "15": 0.0147,
+      "16": 0.0111,
+      "17": 0.0044,
+      "18": 0.0032,
+      "20": 0.0008,
+      "21": 0.0004
+     },
+     "why": {
+      "fga": 1.77,
+      "xpa": 3.18,
+      "fg_pct": 0.85,
+      "xp_pct": 0.914,
+      "t_fga": 1.82,
       "lg_fga": 2.06,
       "wind_pct": 1.0
      }
@@ -491,170 +833,172 @@
    },
    "punters": {
     "home": {
-     "name": "R.Sanchez",
-     "full_name": "Rigoberto Sanchez",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qqy2quqkg7j7q6ofe212",
-     "team_games": 12,
-     "new": false
-    },
-    "away": {
      "name": "J.Stout",
      "full_name": "Jordan Stout",
      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eeftrwsh0aigc7r22goy",
      "team_games": 11,
      "new": false
+    },
+    "away": {
+     "name": "C.Waitman",
+     "full_name": "Corliss Waitman",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tob4qaxxwhpmnalutnk8",
+     "team_games": 10,
+     "new": false
     }
    },
    "overrides_applied": [],
    "coaches": {
-    "home_hc": "Shane Steichen",
-    "away_hc": "John Harbaugh",
-    "home_pc": "Shane Steichen",
-    "away_pc": "Matt Nagy",
-    "home_new_pc": false,
-    "away_new_pc": true,
-    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/colts/ryl3kamnc06bddbsbk6e.jpg",
-    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/giants/e5xqbb3eaaevzutrzyei.jpg",
-    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/colts/ryl3kamnc06bddbsbk6e.jpg",
-    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/giants/nmkq4gyrtd0tbkhtourt.jpg"
+    "home_hc": "John Harbaugh",
+    "away_hc": "Kyle Shanahan",
+    "home_pc": "Matt Nagy",
+    "away_pc": "Kyle Shanahan",
+    "home_new_pc": true,
+    "away_new_pc": false,
+    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/giants/e5xqbb3eaaevzutrzyei.jpg",
+    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_png/49ers/zeksyg5a7ztaigmqtqxx.png",
+    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/giants/nmkq4gyrtd0tbkhtourt.jpg",
+    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_png/49ers/zeksyg5a7ztaigmqtqxx.png"
    }
   },
   {
-   "game_id": "2026_12_TEN_JAX",
-   "gameday": "2026-11-29",
+   "game_id": "2026_13_LAC_TB",
+   "gameday": "2026-12-06",
    "gametime": "13:00",
-   "home": "JAX",
-   "away": "TEN",
+   "home": "TB",
+   "away": "LAC",
    "roof": "outdoors",
-   "wind_mph": 6.3,
+   "wind_mph": 8.1,
    "wind_flag": 0,
    "lines": {
-    "spread_line": 13.5,
-    "total_line": 47.5,
-    "home_tt": 30.5,
-    "away_tt": 17.0
+    "spread_line": 6.0,
+    "total_line": 41.5,
+    "home_tt": 23.75,
+    "away_tt": 17.75
    },
    "drive": {
     "home": {
-     "TD": 0.2756,
-     "FG": 0.1771,
-     "PUNT": 0.4177,
-     "OTHER": 0.1296
+     "TD": 0.2501,
+     "FG": 0.2042,
+     "PUNT": 0.4048,
+     "OTHER": 0.1408
     },
     "away": {
-     "TD": 0.2089,
-     "FG": 0.2461,
-     "PUNT": 0.4121,
-     "OTHER": 0.1329
+     "TD": 0.2525,
+     "FG": 0.217,
+     "PUNT": 0.3955,
+     "OTHER": 0.135
     }
    },
    "punts": {
     "home": {
-     "mean": 3.112,
-     "tt_slope": -0.0655,
+     "mean": 4.25,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 0.94,
-      "opp_f": 0.946,
+      "lg": 3.76,
+      "team_f": 1.043,
+      "opp_f": 1.013,
       "mean_tot": 44.7,
-      "tot_adj": -0.18,
+      "tot_adj": 0.21,
       "wind_adj": -0.0
      }
     },
     "away": {
-     "mean": 3.842,
-     "tt_slope": -0.0655,
+     "mean": 4.141,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 1.077,
-      "opp_f": 0.965,
+      "lg": 3.76,
+      "team_f": 1.052,
+      "opp_f": 0.97,
       "mean_tot": 44.7,
-      "tot_adj": -0.18,
+      "tot_adj": 0.21,
       "wind_adj": -0.0
      }
     },
-    "game_mean": 6.954
+    "game_mean": 8.391
    },
    "kickers": {
     "home": {
-     "name": "C.Little",
-     "full_name": "Cam Little",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mc9goepr7mglrx6ek1fi",
+     "name": "C.McLaughlin",
+     "full_name": "Chase McLaughlin",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/enkzsuyzk232mbq5oe4w",
      "team_games": 11,
      "new": false,
-     "mean": 9.278,
-     "tt_base": 30.5,
-     "tt_slope": 0.1295,
+     "mean": 8.039,
+     "tt_base": 23.75,
+     "tt_slope": 0.129,
      "dist": {
-      "1": 0.004,
-      "2": 0.0112,
-      "3": 0.0244,
-      "4": 0.0463,
-      "5": 0.0635,
-      "6": 0.0887,
-      "7": 0.1102,
-      "8": 0.1114,
-      "9": 0.1014,
-      "10": 0.099,
-      "11": 0.0891,
-      "12": 0.0795,
-      "13": 0.0519,
-      "14": 0.0363,
-      "15": 0.0308,
-      "16": 0.0192,
-      "17": 0.0156,
-      "18": 0.0092,
-      "19": 0.0044,
-      "20": 0.0028,
-      "22": 0.0008,
-      "23": 0.0004
+      "0": 0.0048,
+      "1": 0.0159,
+      "2": 0.0262,
+      "3": 0.0513,
+      "4": 0.066,
+      "5": 0.0986,
+      "6": 0.1129,
+      "7": 0.1113,
+      "8": 0.099,
+      "9": 0.097,
+      "10": 0.0866,
+      "11": 0.0743,
+      "12": 0.0453,
+      "13": 0.0362,
+      "14": 0.0274,
+      "15": 0.0187,
+      "16": 0.0139,
+      "17": 0.0064,
+      "18": 0.0052,
+      "19": 0.002,
+      "21": 0.0012
      },
      "why": {
-      "fga": 2.17,
-      "xpa": 3.53,
-      "fg_pct": 0.898,
-      "xp_pct": 0.974,
-      "t_fga": 2.13,
+      "fga": 2.13,
+      "xpa": 2.43,
+      "fg_pct": 0.884,
+      "xp_pct": 0.978,
+      "t_fga": 2.11,
       "lg_fga": 2.06,
       "wind_pct": 1.0
      }
     },
     "away": {
-     "name": "J.Slye",
-     "full_name": "Joey Slye",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zueytl3rpbz7yxhjpdxg",
+     "name": "C.Dicker",
+     "full_name": "Cameron Dicker",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fvkop13kntnwv3amucpf",
      "team_games": 11,
      "new": false,
-     "mean": 6.225,
-     "tt_base": 17.0,
-     "tt_slope": 0.1284,
+     "mean": 7.45,
+     "tt_base": 17.75,
+     "tt_slope": 0.128,
      "dist": {
-      "0": 0.0439,
-      "1": 0.0447,
-      "2": 0.0647,
-      "3": 0.0903,
-      "4": 0.1114,
-      "5": 0.1118,
-      "6": 0.1014,
-      "7": 0.0974,
-      "8": 0.0895,
-      "9": 0.0751,
-      "10": 0.0511,
-      "11": 0.0371,
-      "12": 0.0304,
-      "13": 0.0192,
-      "14": 0.0148,
-      "15": 0.0088,
-      "16": 0.0048,
-      "17": 0.0024,
-      "19": 0.0012
+      "0": 0.0095,
+      "1": 0.0246,
+      "2": 0.0409,
+      "3": 0.06,
+      "4": 0.0855,
+      "5": 0.1081,
+      "6": 0.1105,
+      "7": 0.1045,
+      "8": 0.0982,
+      "9": 0.0926,
+      "10": 0.0771,
+      "11": 0.0596,
+      "12": 0.0417,
+      "13": 0.0318,
+      "14": 0.0203,
+      "15": 0.0139,
+      "16": 0.0123,
+      "17": 0.0044,
+      "18": 0.0028,
+      "19": 0.0004,
+      "20": 0.0008,
+      "21": 0.0004
      },
      "why": {
-      "fga": 1.94,
-      "xpa": 1.35,
-      "fg_pct": 0.846,
-      "xp_pct": 0.966,
-      "t_fga": 1.96,
+      "fga": 2.2,
+      "xpa": 1.5,
+      "fg_pct": 0.907,
+      "xp_pct": 0.97,
+      "t_fga": 2.16,
       "lg_fga": 2.06,
       "wind_pct": 1.0
      }
@@ -662,170 +1006,338 @@
    },
    "punters": {
     "home": {
-     "name": "L.Cooke",
-     "full_name": "Logan Cooke",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qy2pmeevxy1jndpdq1ai",
-     "team_games": 11,
+     "name": "R.Dixon",
+     "full_name": "Riley Dixon",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wcwfdojcfj0i6y1rb5jn",
+     "team_games": 10,
      "new": false
     },
     "away": {
-     "name": "T.Morstead",
-     "full_name": "Thomas Morstead",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uicxa9bwvrenvcwnoklm",
-     "team_games": 4,
+     "name": "J.Scott",
+     "full_name": "J.K. Scott",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yayikawhfng99cqrosax",
+     "team_games": 11,
      "new": false
     }
    },
    "overrides_applied": [],
    "coaches": {
-    "home_hc": "Liam Coen",
-    "away_hc": "Robert Saleh",
-    "home_pc": "Liam Coen",
-    "away_pc": "Brian Daboll",
-    "home_new_pc": false,
+    "home_hc": "Todd Bowles",
+    "away_hc": "Jim Harbaugh",
+    "home_pc": "Zac Robinson",
+    "away_pc": "Mike McDaniel",
+    "home_new_pc": true,
     "away_new_pc": true,
-    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/jaguars/flrzd3amfwdd3ga71dag.jpg",
-    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/titans/fflteh2nl88z9oocmsnj.jpg",
-    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/jaguars/flrzd3amfwdd3ga71dag.jpg",
-    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/titans/a9bztzhfpemeemalfxkn.jpg"
+    "home_hc_photo": "https://static.clubs.nfl.com/image/private/t_headshot_desktop/f_auto/buccaneers/jpogwxmoztyg1pusjnum.jpg",
+    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/chargers/mkoyd76svgrapwhpujxp.jpg",
+    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/buccaneers/zutxtvcex1kejjw6uqq7.jpg",
+    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/chargers/xj1ifsjajstwchqhgcfl.jpg"
    }
   },
   {
-   "game_id": "2026_12_NYJ_MIA",
-   "gameday": "2026-11-29",
+   "game_id": "2026_13_WAS_TEN",
+   "gameday": "2026-12-06",
    "gametime": "13:00",
-   "home": "MIA",
-   "away": "NYJ",
+   "home": "TEN",
+   "away": "WAS",
    "roof": "outdoors",
-   "wind_mph": 10.1,
-   "wind_flag": 0,
+   "wind_mph": 16.0,
+   "wind_flag": 1,
    "lines": {
-    "spread_line": -6.5,
-    "total_line": 39.5,
-    "home_tt": 16.5,
-    "away_tt": 23.0
+    "spread_line": -3.5,
+    "total_line": 43.5,
+    "home_tt": 20.0,
+    "away_tt": 23.5
    },
    "drive": {
     "home": {
-     "TD": 0.2529,
-     "FG": 0.1885,
-     "PUNT": 0.4261,
-     "OTHER": 0.1325
+     "TD": 0.2306,
+     "FG": 0.2624,
+     "PUNT": 0.3849,
+     "OTHER": 0.1222
     },
     "away": {
-     "TD": 0.2235,
-     "FG": 0.2301,
-     "PUNT": 0.4255,
-     "OTHER": 0.1208
+     "TD": 0.2136,
+     "FG": 0.2352,
+     "PUNT": 0.4095,
+     "OTHER": 0.1418
     }
    },
    "punts": {
     "home": {
-     "mean": 4.104,
-     "tt_slope": -0.0655,
+     "mean": 3.69,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 0.974,
-      "opp_f": 1.036,
+      "lg": 3.76,
+      "team_f": 1.076,
+      "opp_f": 0.969,
       "mean_tot": 44.7,
-      "tot_adj": 0.34,
+      "tot_adj": 0.08,
+      "wind_adj": -0.43
+     }
+    },
+    "away": {
+     "mean": 3.296,
+     "tt_slope": -0.067,
+     "why": {
+      "lg": 3.76,
+      "team_f": 1.012,
+      "opp_f": 0.944,
+      "mean_tot": 44.7,
+      "tot_adj": 0.08,
+      "wind_adj": -0.43
+     }
+    },
+    "game_mean": 6.986
+   },
+   "kickers": {
+    "home": {
+     "name": "J.Slye",
+     "full_name": "Joey Slye",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zueytl3rpbz7yxhjpdxg",
+     "team_games": 11,
+     "new": false,
+     "mean": 5.732,
+     "tt_base": 20.0,
+     "tt_slope": 0.1273,
+     "dist": {
+      "0": 0.0624,
+      "1": 0.0541,
+      "2": 0.0775,
+      "3": 0.1045,
+      "4": 0.1129,
+      "5": 0.1017,
+      "6": 0.1025,
+      "7": 0.0946,
+      "8": 0.0819,
+      "9": 0.068,
+      "10": 0.0425,
+      "11": 0.0334,
+      "12": 0.0234,
+      "13": 0.0171,
+      "14": 0.0099,
+      "15": 0.0083,
+      "16": 0.0032,
+      "17": 0.0008,
+      "19": 0.0012
+     },
+     "why": {
+      "fga": 1.68,
+      "xpa": 1.74,
+      "fg_pct": 0.845,
+      "xp_pct": 0.966,
+      "t_fga": 1.96,
+      "lg_fga": 2.06,
+      "wind_pct": 0.95
+     }
+    },
+    "away": {
+     "name": "D.Stevens",
+     "full_name": "Drew Stevens",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dzlynw7seoaqck1r2il3",
+     "team_games": 11,
+     "new": false,
+     "mean": 6.922,
+     "tt_base": 23.5,
+     "tt_slope": 0.1189,
+     "dist": {
+      "0": 0.0238,
+      "1": 0.029,
+      "2": 0.0497,
+      "3": 0.0696,
+      "4": 0.1061,
+      "5": 0.1141,
+      "6": 0.1021,
+      "7": 0.1037,
+      "8": 0.0974,
+      "9": 0.0819,
+      "10": 0.0723,
+      "11": 0.0429,
+      "12": 0.0358,
+      "13": 0.027,
+      "14": 0.0175,
+      "15": 0.0123,
+      "16": 0.0076,
+      "17": 0.004,
+      "18": 0.002,
+      "20": 0.0012
+     },
+     "why": {
+      "fga": 1.96,
+      "xpa": 2.39,
+      "fg_pct": 0.854,
+      "xp_pct": 0.902,
+      "t_fga": 2.18,
+      "lg_fga": 2.06,
+      "wind_pct": 0.95
+     }
+    }
+   },
+   "punters": {
+    "home": {
+     "name": "T.Morstead",
+     "full_name": "Thomas Morstead",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uicxa9bwvrenvcwnoklm",
+     "team_games": 4,
+     "new": false
+    },
+    "away": {
+     "name": "T.Way",
+     "full_name": "Tress Way",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u61eijcazx9o4lb0lwp3",
+     "team_games": 11,
+     "new": false
+    }
+   },
+   "overrides_applied": [],
+   "coaches": {
+    "home_hc": "Robert Saleh",
+    "away_hc": "Dan Quinn",
+    "home_pc": "Brian Daboll",
+    "away_pc": "David Blough",
+    "home_new_pc": true,
+    "away_new_pc": true,
+    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/titans/fflteh2nl88z9oocmsnj.jpg",
+    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/commanders/gsrnytky7zjsvlxyk5gq.jpg",
+    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/titans/a9bztzhfpemeemalfxkn.jpg",
+    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/commanders/p7huagfywwgrwcwsyfp5.jpg"
+   }
+  },
+  {
+   "game_id": "2026_13_PHI_ARI",
+   "gameday": "2026-12-06",
+   "gametime": "16:05",
+   "home": "ARI",
+   "away": "PHI",
+   "roof": "nan",
+   "wind_mph": 0.0,
+   "wind_flag": 0,
+   "lines": {
+    "spread_line": -3.5,
+    "total_line": 37.5,
+    "home_tt": 17.0,
+    "away_tt": 20.5
+   },
+   "drive": {
+    "home": {
+     "TD": 0.2325,
+     "FG": 0.2161,
+     "PUNT": 0.4085,
+     "OTHER": 0.1429
+    },
+    "away": {
+     "TD": 0.249,
+     "FG": 0.1957,
+     "PUNT": 0.402,
+     "OTHER": 0.1533
+    }
+   },
+   "punts": {
+    "home": {
+     "mean": 4.619,
+     "tt_slope": -0.067,
+     "why": {
+      "lg": 3.76,
+      "team_f": 1.045,
+      "opp_f": 1.038,
+      "mean_tot": 44.7,
+      "tot_adj": 0.48,
       "wind_adj": -0.0
      }
     },
     "away": {
-     "mean": 4.101,
-     "tt_slope": -0.0655,
+     "mean": 4.14,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 1.053,
-      "opp_f": 0.925,
+      "lg": 3.76,
+      "team_f": 1.08,
+      "opp_f": 0.864,
       "mean_tot": 44.7,
-      "tot_adj": 0.34,
+      "tot_adj": 0.48,
       "wind_adj": -0.0
      }
     },
-    "game_mean": 8.205
+    "game_mean": 8.759
    },
    "kickers": {
     "home": {
-     "name": "D.Carlson",
-     "full_name": "Daniel Carlson",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sg14zc3ogddzln26wchc",
-     "team_games": 2,
-     "new": true,
-     "mean": 6.311,
-     "tt_base": 16.5,
-     "tt_slope": 0.1241,
+     "name": "C.Ryland",
+     "full_name": "Chad Ryland",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gbfzwbzdl9wj582nh5g9",
+     "team_games": 12,
+     "new": false,
+     "mean": 6.605,
+     "tt_base": 17.0,
+     "tt_slope": 0.1276,
      "dist": {
-      "0": 0.0379,
-      "1": 0.0455,
-      "2": 0.0635,
-      "3": 0.0875,
-      "4": 0.1102,
-      "5": 0.1106,
-      "6": 0.1034,
-      "7": 0.097,
-      "8": 0.0899,
-      "9": 0.0799,
-      "10": 0.0535,
-      "11": 0.0371,
-      "12": 0.0312,
-      "13": 0.0192,
-      "14": 0.0152,
-      "15": 0.0096,
-      "16": 0.0048,
-      "17": 0.0028,
-      "19": 0.0008,
-      "20": 0.0004
+      "0": 0.0302,
+      "1": 0.037,
+      "2": 0.058,
+      "3": 0.0787,
+      "4": 0.1085,
+      "5": 0.1109,
+      "6": 0.1065,
+      "7": 0.0974,
+      "8": 0.0974,
+      "9": 0.0747,
+      "10": 0.0668,
+      "11": 0.0417,
+      "12": 0.033,
+      "13": 0.0207,
+      "14": 0.0159,
+      "15": 0.0131,
+      "16": 0.0052,
+      "17": 0.0024,
+      "18": 0.0008,
+      "19": 0.0004,
+      "20": 0.0008
      },
      "why": {
       "fga": 2.06,
-      "xpa": 1.33,
-      "fg_pct": 0.822,
-      "xp_pct": 0.934,
+      "xpa": 1.42,
+      "fg_pct": 0.846,
+      "xp_pct": 0.968,
       "t_fga": 2.05,
       "lg_fga": 2.06,
       "wind_pct": 1.0
      }
     },
     "away": {
-     "name": "J.Sanders",
-     "full_name": "Jason Sanders",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t8xrcrcuttghirqbc1bu",
-     "team_games": 12,
+     "name": "J.Elliott",
+     "full_name": "Jake Elliott",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gxy1mhbnz1p2nufkg8qz",
+     "team_games": 11,
      "new": false,
-     "mean": 8.096,
-     "tt_base": 23.0,
-     "tt_slope": 0.1266,
+     "mean": 6.175,
+     "tt_base": 20.5,
+     "tt_slope": 0.129,
      "dist": {
-      "0": 0.0048,
-      "1": 0.0144,
-      "2": 0.026,
-      "3": 0.0515,
-      "4": 0.0655,
-      "5": 0.0935,
-      "6": 0.1154,
-      "7": 0.1106,
-      "8": 0.0994,
-      "9": 0.0958,
-      "10": 0.0919,
-      "11": 0.0723,
-      "12": 0.0439,
-      "13": 0.0375,
-      "14": 0.0292,
-      "15": 0.0188,
-      "16": 0.0144,
-      "17": 0.0072,
-      "18": 0.0048,
-      "19": 0.002,
-      "21": 0.0012
+      "0": 0.0441,
+      "1": 0.0465,
+      "2": 0.066,
+      "3": 0.0914,
+      "4": 0.1125,
+      "5": 0.1093,
+      "6": 0.1014,
+      "7": 0.0962,
+      "8": 0.093,
+      "9": 0.0731,
+      "10": 0.0493,
+      "11": 0.0378,
+      "12": 0.0298,
+      "13": 0.0187,
+      "14": 0.0147,
+      "15": 0.0079,
+      "16": 0.0048,
+      "17": 0.0024,
+      "19": 0.0012
      },
      "why": {
-      "fga": 2.34,
-      "xpa": 2.07,
-      "fg_pct": 0.875,
-      "xp_pct": 0.952,
-      "t_fga": 2.27,
+      "fga": 1.65,
+      "xpa": 2.08,
+      "fg_pct": 0.838,
+      "xp_pct": 0.979,
+      "t_fga": 1.73,
       "lg_fga": 2.06,
       "wind_pct": 1.0
      }
@@ -833,89 +1345,265 @@
    },
    "punters": {
     "home": {
+     "name": "B.Gillikin",
+     "full_name": "Blake Gillikin",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pgasxtghfviimlj55tn0",
+     "team_games": 12,
+     "new": false
+    },
+    "away": {
+     "name": "B.Mann",
+     "full_name": "Braden Mann",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eizeojehmxkvvfahj1tk",
+     "team_games": 11,
+     "new": false
+    }
+   },
+   "overrides_applied": [
+    {
+     "team": "PHI",
+     "flag": "NEW_QB"
+    }
+   ],
+   "coaches": {
+    "home_hc": "Mike LaFleur",
+    "away_hc": "Nick Sirianni",
+    "home_pc": "Mike LaFleur",
+    "away_pc": "Sean Mannion",
+    "home_new_pc": true,
+    "away_new_pc": true,
+    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/cardinals/oslbhmncmtr07ff5mnwu.jpg",
+    "away_hc_photo": "https://static.clubs.nfl.com/image/private/t_headshot_desktop/f_auto/v1613077310/eagles/bqj3sr1r5pbs3w6epgrx.jpg",
+    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/cardinals/oslbhmncmtr07ff5mnwu.jpg",
+    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_png/eagles/bpixaidvibwkawmetq0m.png"
+   }
+  },
+  {
+   "game_id": "2026_13_MIA_DEN",
+   "gameday": "2026-12-06",
+   "gametime": "16:05",
+   "home": "DEN",
+   "away": "MIA",
+   "roof": "outdoors",
+   "wind_mph": 10.1,
+   "wind_flag": 0,
+   "lines": {
+    "spread_line": 16.5,
+    "total_line": 36.5,
+    "home_tt": 26.5,
+    "away_tt": 10.0
+   },
+   "drive": {
+    "home": {
+     "TD": 0.2153,
+     "FG": 0.2264,
+     "PUNT": 0.4331,
+     "OTHER": 0.1252
+    },
+    "away": {
+     "TD": 0.2068,
+     "FG": 0.1883,
+     "PUNT": 0.4794,
+     "OTHER": 0.1256
+    }
+   },
+   "punts": {
+    "home": {
+     "mean": 4.9,
+     "tt_slope": -0.067,
+     "why": {
+      "lg": 3.76,
+      "team_f": 1.18,
+      "opp_f": 0.923,
+      "mean_tot": 44.7,
+      "tot_adj": 0.55,
+      "wind_adj": -0.0
+     }
+    },
+    "away": {
+     "mean": 4.769,
+     "tt_slope": -0.067,
+     "why": {
+      "lg": 3.76,
+      "team_f": 0.972,
+      "opp_f": 1.177,
+      "mean_tot": 44.7,
+      "tot_adj": 0.55,
+      "wind_adj": -0.0
+     }
+    },
+    "game_mean": 9.669
+   },
+   "kickers": {
+    "home": {
+     "name": "W.Lutz",
+     "full_name": "Wil Lutz",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vcglg5vsgbiyggwibgy0",
+     "team_games": 11,
+     "new": false,
+     "mean": 7.824,
+     "tt_base": 26.5,
+     "tt_slope": 0.1302,
+     "dist": {
+      "0": 0.0056,
+      "1": 0.0199,
+      "2": 0.0314,
+      "3": 0.0517,
+      "4": 0.0743,
+      "5": 0.1045,
+      "6": 0.1157,
+      "7": 0.101,
+      "8": 0.1029,
+      "9": 0.095,
+      "10": 0.0827,
+      "11": 0.0703,
+      "12": 0.0401,
+      "13": 0.0386,
+      "14": 0.0238,
+      "15": 0.0179,
+      "16": 0.0103,
+      "17": 0.0083,
+      "18": 0.0036,
+      "19": 0.0012,
+      "21": 0.0012
+     },
+     "why": {
+      "fga": 1.99,
+      "xpa": 2.77,
+      "fg_pct": 0.852,
+      "xp_pct": 0.988,
+      "t_fga": 2.0,
+      "lg_fga": 2.06,
+      "wind_pct": 1.0
+     }
+    },
+    "away": {
+     "name": "D.Carlson",
+     "full_name": "Daniel Carlson",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sg14zc3ogddzln26wchc",
+     "team_games": 2,
+     "new": true,
+     "mean": 5.511,
+     "tt_base": 10.0,
+     "tt_slope": 0.1232,
+     "dist": {
+      "0": 0.0723,
+      "1": 0.0588,
+      "2": 0.0823,
+      "3": 0.1081,
+      "4": 0.1113,
+      "5": 0.1041,
+      "6": 0.0994,
+      "7": 0.0938,
+      "8": 0.0775,
+      "9": 0.0616,
+      "10": 0.0413,
+      "11": 0.0318,
+      "12": 0.0211,
+      "13": 0.0143,
+      "14": 0.0135,
+      "15": 0.0044,
+      "16": 0.0028,
+      "17": 0.0004,
+      "18": 0.0008,
+      "19": 0.0004
+     },
+     "why": {
+      "fga": 2.05,
+      "xpa": 0.49,
+      "fg_pct": 0.822,
+      "xp_pct": 0.934,
+      "t_fga": 2.05,
+      "lg_fga": 2.06,
+      "wind_pct": 1.0
+     }
+    }
+   },
+   "punters": {
+    "home": {
+     "name": "J.Crawshaw",
+     "full_name": "Jeremy Crawshaw",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ybqasaukmya02ajzgoaz",
+     "team_games": 11,
+     "new": false
+    },
+    "away": {
      "name": "J.Browning",
      "full_name": "Jack Browning",
      "headshot": null,
      "team_games": 2,
      "new": true
-    },
-    "away": {
-     "name": "A.McNamara",
-     "full_name": "Austin McNamara",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ajhnh4vkc0dhg1ywe8le",
-     "team_games": 11,
-     "new": false
     }
    },
    "overrides_applied": [],
    "coaches": {
-    "home_hc": "Jeff Hafley",
-    "away_hc": "Aaron Glenn",
-    "home_pc": "Bobby Slowik",
-    "away_pc": "Frank Reich",
-    "home_new_pc": true,
+    "home_hc": "Sean Payton",
+    "away_hc": "Jeff Hafley",
+    "home_pc": "Sean Payton",
+    "away_pc": "Bobby Slowik",
+    "home_new_pc": false,
     "away_new_pc": true,
-    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/dolphins/cgnnqs8d7ngwnmssmhfa.jpg",
-    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_png/jets/o9oqdjxllj9fiqdgd1sx.png",
-    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/dolphins/ww5qxutszxderq24t0wo.jpg",
-    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_png/jets/aco3lepunfgtdyv6i2ks.png"
+    "home_hc_photo": "https://static.clubs.nfl.com/image/private/t_headshot_desktop/f_auto/broncos/b1br0juh1rp9krapsae8.jpg",
+    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/dolphins/cgnnqs8d7ngwnmssmhfa.jpg",
+    "home_pc_photo": "https://static.clubs.nfl.com/image/private/t_headshot_desktop/f_auto/broncos/b1br0juh1rp9krapsae8.jpg",
+    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/dolphins/ww5qxutszxderq24t0wo.jpg"
    }
   },
   {
-   "game_id": "2026_12_ATL_MIN",
-   "gameday": "2026-11-29",
-   "gametime": "13:00",
+   "game_id": "2026_13_CAR_MIN",
+   "gameday": "2026-12-06",
+   "gametime": "16:25",
    "home": "MIN",
-   "away": "ATL",
+   "away": "CAR",
    "roof": "dome",
    "wind_mph": 0.0,
    "wind_flag": 0,
    "lines": {
-    "spread_line": 6.5,
-    "total_line": 41.5,
-    "home_tt": 24.0,
-    "away_tt": 17.5
+    "spread_line": 7.0,
+    "total_line": 44.5,
+    "home_tt": 25.75,
+    "away_tt": 18.75
    },
    "drive": {
     "home": {
-     "TD": 0.2552,
-     "FG": 0.2278,
-     "PUNT": 0.3635,
-     "OTHER": 0.1535
+     "TD": 0.2163,
+     "FG": 0.2549,
+     "PUNT": 0.3646,
+     "OTHER": 0.1642
     },
     "away": {
-     "TD": 0.2205,
-     "FG": 0.1917,
-     "PUNT": 0.4259,
-     "OTHER": 0.162
+     "TD": 0.2302,
+     "FG": 0.1875,
+     "PUNT": 0.4214,
+     "OTHER": 0.1609
     }
    },
    "punts": {
     "home": {
-     "mean": 4.016,
-     "tt_slope": -0.0655,
+     "mean": 3.642,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 1.019,
-      "opp_f": 0.982,
+      "lg": 3.76,
+      "team_f": 1.018,
+      "opp_f": 0.933,
       "mean_tot": 44.7,
-      "tot_adj": 0.21,
+      "tot_adj": 0.01,
       "wind_adj": -0.0
      }
     },
     "away": {
-     "mean": 4.163,
-     "tt_slope": -0.0655,
+     "mean": 4.057,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 0.979,
-      "opp_f": 1.084,
+      "lg": 3.76,
+      "team_f": 0.997,
+      "opp_f": 1.083,
       "mean_tot": 44.7,
-      "tot_adj": 0.21,
+      "tot_adj": 0.01,
       "wind_adj": -0.0
      }
     },
-    "game_mean": 8.179
+    "game_mean": 7.699
    },
    "kickers": {
     "home": {
@@ -924,37 +1612,36 @@
      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kgctxvtvo8sn1zyh2m1c",
      "team_games": 11,
      "new": false,
-     "mean": 8.479,
-     "tt_base": 24.0,
-     "tt_slope": 0.1314,
+     "mean": 8.701,
+     "tt_base": 25.75,
+     "tt_slope": 0.1304,
      "dist": {
-      "0": 0.0036,
-      "1": 0.0064,
-      "2": 0.0236,
-      "3": 0.0423,
-      "4": 0.0591,
-      "5": 0.0827,
-      "6": 0.1094,
-      "7": 0.1098,
-      "8": 0.1042,
-      "9": 0.0982,
-      "10": 0.0931,
-      "11": 0.0775,
-      "12": 0.0607,
-      "13": 0.0415,
-      "14": 0.0308,
-      "15": 0.0204,
-      "16": 0.0156,
-      "17": 0.0124,
-      "18": 0.0048,
-      "19": 0.0024,
-      "20": 0.0004,
-      "21": 0.0004,
-      "22": 0.0008
+      "0": 0.0016,
+      "1": 0.0056,
+      "2": 0.0211,
+      "3": 0.035,
+      "4": 0.0548,
+      "5": 0.0783,
+      "6": 0.1053,
+      "7": 0.1137,
+      "8": 0.1014,
+      "9": 0.101,
+      "10": 0.0958,
+      "11": 0.0807,
+      "12": 0.0688,
+      "13": 0.0405,
+      "14": 0.0338,
+      "15": 0.0238,
+      "16": 0.0155,
+      "17": 0.0107,
+      "18": 0.0079,
+      "19": 0.0028,
+      "20": 0.0008,
+      "22": 0.0012
      },
      "why": {
       "fga": 2.34,
-      "xpa": 2.38,
+      "xpa": 2.61,
       "fg_pct": 0.871,
       "xp_pct": 0.989,
       "t_fga": 2.27,
@@ -963,42 +1650,41 @@
      }
     },
     "away": {
-     "name": "J.Moody",
-     "full_name": "Jake Moody",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/apt7uakuwoxlpsjp5lp5",
-     "team_games": 2,
-     "new": true,
-     "mean": 6.68,
-     "tt_base": 17.5,
-     "tt_slope": 0.1281,
+     "name": "R.Fitzgerald",
+     "full_name": "Ryan Fitzgerald",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/giy8qnq6njxzwtqvqdsm",
+     "team_games": 11,
+     "new": false,
+     "mean": 6.148,
+     "tt_base": 18.75,
+     "tt_slope": 0.1166,
      "dist": {
-      "0": 0.0288,
-      "1": 0.0359,
-      "2": 0.0559,
-      "3": 0.0787,
-      "4": 0.109,
-      "5": 0.1086,
-      "6": 0.1054,
-      "7": 0.0994,
-      "8": 0.0938,
-      "9": 0.0783,
-      "10": 0.0687,
-      "11": 0.0403,
-      "12": 0.0359,
-      "13": 0.0224,
-      "14": 0.0152,
-      "15": 0.0128,
-      "16": 0.006,
-      "17": 0.0028,
-      "18": 0.0008,
-      "20": 0.0012
+      "0": 0.0445,
+      "1": 0.0477,
+      "2": 0.066,
+      "3": 0.0938,
+      "4": 0.1105,
+      "5": 0.1113,
+      "6": 0.1017,
+      "7": 0.0942,
+      "8": 0.0914,
+      "9": 0.0763,
+      "10": 0.0465,
+      "11": 0.0374,
+      "12": 0.0298,
+      "13": 0.0183,
+      "14": 0.0147,
+      "15": 0.0076,
+      "16": 0.0048,
+      "17": 0.0024,
+      "19": 0.0012
      },
      "why": {
-      "fga": 2.11,
-      "xpa": 1.52,
-      "fg_pct": 0.824,
-      "xp_pct": 0.964,
-      "t_fga": 2.09,
+      "fga": 1.76,
+      "xpa": 1.79,
+      "fg_pct": 0.863,
+      "xp_pct": 0.883,
+      "t_fga": 1.82,
       "lg_fga": 2.06,
       "wind_pct": 1.0
      }
@@ -1013,9 +1699,9 @@
      "new": false
     },
     "away": {
-     "name": "J.Bailey",
-     "full_name": "Jake Bailey",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/a6kyra3lxgf96rrotpi3",
+     "name": "S.Martin",
+     "full_name": "Sam Martin",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/edhegnq9rbphynrogxzh",
      "team_games": 11,
      "new": false
     }
@@ -1023,324 +1709,152 @@
    "overrides_applied": [],
    "coaches": {
     "home_hc": "Kevin O'Connell",
-    "away_hc": "Kevin Stefanski",
+    "away_hc": "Dave Canales",
     "home_pc": "Kevin O'Connell",
-    "away_pc": "Tommy Rees",
+    "away_pc": "Dave Canales",
     "home_new_pc": false,
-    "away_new_pc": true,
+    "away_new_pc": false,
     "home_hc_photo": "https://static.clubs.nfl.com/image/private/t_headshot_desktop/f_auto/vikings/hozn31ftfmnuslvaojle.jpg",
-    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/falcons/hive6yboznqujosi0t6a.jpg",
+    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/panthers/gnjgelxbhaldo4iskf45.jpg",
     "home_pc_photo": "https://static.clubs.nfl.com/image/private/t_headshot_desktop/f_auto/vikings/hozn31ftfmnuslvaojle.jpg",
-    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/falcons/basdki1ygra8efjkn2dl.jpg"
+    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/panthers/gnjgelxbhaldo4iskf45.jpg"
    }
   },
   {
-   "game_id": "2026_12_NE_LAC",
-   "gameday": "2026-11-29",
-   "gametime": "16:05",
-   "home": "LAC",
-   "away": "NE",
-   "roof": "dome",
-   "wind_mph": 0.0,
+   "game_id": "2026_13_BUF_NE",
+   "gameday": "2026-12-06",
+   "gametime": "16:25",
+   "home": "NE",
+   "away": "BUF",
+   "roof": "outdoors",
+   "wind_mph": 7.8,
    "wind_flag": 0,
    "lines": {
-    "spread_line": -3.0,
-    "total_line": 36.5,
-    "home_tt": 16.75,
-    "away_tt": 19.75
+    "spread_line": -8.5,
+    "total_line": 44.5,
+    "home_tt": 18.0,
+    "away_tt": 26.5
    },
    "drive": {
     "home": {
-     "TD": 0.2688,
-     "FG": 0.2155,
-     "PUNT": 0.3915,
-     "OTHER": 0.1242
+     "TD": 0.2564,
+     "FG": 0.1761,
+     "PUNT": 0.431,
+     "OTHER": 0.1365
     },
     "away": {
-     "TD": 0.237,
-     "FG": 0.1891,
-     "PUNT": 0.3991,
-     "OTHER": 0.1748
+     "TD": 0.2685,
+     "FG": 0.194,
+     "PUNT": 0.4014,
+     "OTHER": 0.1361
     }
    },
    "punts": {
     "home": {
-     "mean": 4.718,
-     "tt_slope": -0.0655,
+     "mean": 3.93,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 1.047,
-      "opp_f": 1.048,
+      "lg": 3.76,
+      "team_f": 1.013,
+      "opp_f": 1.021,
       "mean_tot": 44.7,
-      "tot_adj": 0.54,
+      "tot_adj": 0.01,
       "wind_adj": -0.0
      }
     },
     "away": {
-     "mean": 4.364,
-     "tt_slope": -0.0655,
+     "mean": 3.046,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 1.007,
-      "opp_f": 1.006,
+      "lg": 3.76,
+      "team_f": 0.818,
+      "opp_f": 1.054,
       "mean_tot": 44.7,
-      "tot_adj": 0.54,
+      "tot_adj": 0.01,
       "wind_adj": -0.0
      }
     },
-    "game_mean": 9.082
+    "game_mean": 6.976
    },
    "kickers": {
     "home": {
-     "name": "C.Dicker",
-     "full_name": "Cameron Dicker",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fvkop13kntnwv3amucpf",
-     "team_games": 10,
-     "new": false,
-     "mean": 7.447,
-     "tt_base": 16.75,
-     "tt_slope": 0.129,
-     "dist": {
-      "0": 0.0104,
-      "1": 0.024,
-      "2": 0.0427,
-      "3": 0.0603,
-      "4": 0.0827,
-      "5": 0.1114,
-      "6": 0.109,
-      "7": 0.1046,
-      "8": 0.0986,
-      "9": 0.0911,
-      "10": 0.0767,
-      "11": 0.0607,
-      "12": 0.0407,
-      "13": 0.0312,
-      "14": 0.02,
-      "15": 0.0152,
-      "16": 0.012,
-      "17": 0.0048,
-      "18": 0.0024,
-      "19": 0.0004,
-      "20": 0.0004,
-      "21": 0.0008
-     },
-     "why": {
-      "fga": 2.25,
-      "xpa": 1.39,
-      "fg_pct": 0.906,
-      "xp_pct": 0.97,
-      "t_fga": 2.2,
-      "lg_fga": 2.06,
-      "wind_pct": 1.0
-     }
-    },
-    "away": {
      "name": "A.Borregales",
      "full_name": "Andy Borregales",
      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/enykic9eob4ogreebucl",
-     "team_games": 10,
+     "team_games": 11,
      "new": false,
-     "mean": 6.197,
-     "tt_base": 19.75,
-     "tt_slope": 0.1276,
+     "mean": 5.862,
+     "tt_base": 18.0,
+     "tt_slope": 0.127,
      "dist": {
-      "0": 0.0439,
-      "1": 0.0459,
-      "2": 0.0671,
-      "3": 0.0899,
-      "4": 0.1138,
-      "5": 0.109,
-      "6": 0.1022,
-      "7": 0.097,
-      "8": 0.0899,
-      "9": 0.0743,
-      "10": 0.0483,
-      "11": 0.0387,
-      "12": 0.0292,
-      "13": 0.02,
-      "14": 0.0144,
-      "15": 0.008,
-      "16": 0.0048,
-      "17": 0.0024,
+      "0": 0.0548,
+      "1": 0.0505,
+      "2": 0.0719,
+      "3": 0.1073,
+      "4": 0.1121,
+      "5": 0.1045,
+      "6": 0.1033,
+      "7": 0.0954,
+      "8": 0.0819,
+      "9": 0.0711,
+      "10": 0.0413,
+      "11": 0.0366,
+      "12": 0.0254,
+      "13": 0.0187,
+      "14": 0.0107,
+      "15": 0.0079,
+      "16": 0.0036,
+      "17": 0.0016,
       "19": 0.0012
      },
      "why": {
-      "fga": 1.71,
-      "xpa": 2.04,
-      "fg_pct": 0.828,
-      "xp_pct": 0.961,
-      "t_fga": 1.78,
+      "fga": 1.64,
+      "xpa": 1.86,
+      "fg_pct": 0.827,
+      "xp_pct": 0.964,
+      "t_fga": 1.73,
       "lg_fga": 2.06,
       "wind_pct": 1.0
      }
-    }
-   },
-   "punters": {
-    "home": {
-     "name": "J.Scott",
-     "full_name": "J.K. Scott",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yayikawhfng99cqrosax",
-     "team_games": 10,
-     "new": false
     },
     "away": {
-     "name": "M.Wishnowsky",
-     "full_name": "Mitch Wishnowsky",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iibrd4iyybnueibqf5e3",
-     "team_games": 10,
-     "new": false
-    }
-   },
-   "overrides_applied": [],
-   "coaches": {
-    "home_hc": "Jim Harbaugh",
-    "away_hc": "Mike Vrabel",
-    "home_pc": "Mike McDaniel",
-    "away_pc": "Josh McDaniels",
-    "home_new_pc": true,
-    "away_new_pc": false,
-    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/chargers/mkoyd76svgrapwhpujxp.jpg",
-    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_png/patriots/vyawltlzxdygn1ubmr7c.png",
-    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/chargers/xj1ifsjajstwchqhgcfl.jpg",
-    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_png/patriots/bidlnwaxv8yq9fmel75c.png"
-   }
-  },
-  {
-   "game_id": "2026_12_WAS_ARI",
-   "gameday": "2026-11-29",
-   "gametime": "16:25",
-   "home": "ARI",
-   "away": "WAS",
-   "roof": "nan",
-   "wind_mph": 0.0,
-   "wind_flag": 0,
-   "lines": {
-    "spread_line": -6.0,
-    "total_line": 41.5,
-    "home_tt": 17.75,
-    "away_tt": 23.75
-   },
-   "drive": {
-    "home": {
-     "TD": 0.2526,
-     "FG": 0.2224,
-     "PUNT": 0.3945,
-     "OTHER": 0.1305
-    },
-    "away": {
-     "TD": 0.2222,
-     "FG": 0.2519,
-     "PUNT": 0.3907,
-     "OTHER": 0.1352
-    }
-   },
-   "punts": {
-    "home": {
-     "mean": 4.093,
-     "tt_slope": -0.0655,
-     "why": {
-      "lg": 3.75,
-      "team_f": 1.046,
-      "opp_f": 0.968,
-      "mean_tot": 44.7,
-      "tot_adj": 0.21,
-      "wind_adj": -0.0
-     }
-    },
-    "away": {
-     "mean": 3.542,
-     "tt_slope": -0.0655,
-     "why": {
-      "lg": 3.75,
-      "team_f": 1.012,
-      "opp_f": 0.861,
-      "mean_tot": 44.7,
-      "tot_adj": 0.21,
-      "wind_adj": -0.0
-     }
-    },
-    "game_mean": 7.635
-   },
-   "kickers": {
-    "home": {
-     "name": "C.Ryland",
-     "full_name": "Chad Ryland",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gbfzwbzdl9wj582nh5g9",
+     "name": "T.Bass",
+     "full_name": "Tyler Bass",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nybemwh44rplken2tdnx",
      "team_games": 11,
      "new": false,
-     "mean": 6.783,
-     "tt_base": 17.75,
-     "tt_slope": 0.1284,
+     "mean": 8.097,
+     "tt_base": 26.5,
+     "tt_slope": 0.1245,
      "dist": {
-      "0": 0.0276,
-      "1": 0.0323,
-      "2": 0.0543,
-      "3": 0.0751,
-      "4": 0.103,
-      "5": 0.1142,
-      "6": 0.1066,
-      "7": 0.0982,
-      "8": 0.0966,
-      "9": 0.0811,
-      "10": 0.0671,
-      "11": 0.0419,
-      "12": 0.0359,
-      "13": 0.0244,
-      "14": 0.0176,
-      "15": 0.0116,
-      "16": 0.0072,
-      "17": 0.0032,
-      "18": 0.0008,
-      "20": 0.0012
-     },
-     "why": {
-      "fga": 2.1,
-      "xpa": 1.51,
-      "fg_pct": 0.844,
-      "xp_pct": 0.967,
-      "t_fga": 2.09,
-      "lg_fga": 2.06,
-      "wind_pct": 1.0
-     }
-    },
-    "away": {
-     "name": "D.Stevens",
-     "full_name": "Drew Stevens",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dzlynw7seoaqck1r2il3",
-     "team_games": 10,
-     "new": false,
-     "mean": 7.853,
-     "tt_base": 23.75,
-     "tt_slope": 0.1189,
-     "dist": {
-      "0": 0.0056,
-      "1": 0.0196,
-      "2": 0.0308,
-      "3": 0.0531,
-      "4": 0.0739,
-      "5": 0.1022,
-      "6": 0.1154,
-      "7": 0.103,
-      "8": 0.1038,
-      "9": 0.0954,
-      "10": 0.0807,
-      "11": 0.0687,
-      "12": 0.0419,
-      "13": 0.0379,
-      "14": 0.0252,
-      "15": 0.018,
-      "16": 0.0112,
-      "17": 0.0076,
-      "18": 0.0032,
-      "19": 0.0016,
+      "0": 0.0048,
+      "1": 0.0135,
+      "2": 0.0266,
+      "3": 0.0505,
+      "4": 0.066,
+      "5": 0.095,
+      "6": 0.1133,
+      "7": 0.1085,
+      "8": 0.1029,
+      "9": 0.0958,
+      "10": 0.0914,
+      "11": 0.0727,
+      "12": 0.0449,
+      "13": 0.0366,
+      "14": 0.0298,
+      "15": 0.0179,
+      "16": 0.0147,
+      "17": 0.0068,
+      "18": 0.0048,
+      "19": 0.0024,
       "21": 0.0012
      },
      "why": {
-      "fga": 2.19,
-      "xpa": 2.41,
-      "fg_pct": 0.869,
-      "xp_pct": 0.893,
-      "t_fga": 2.15,
+      "fga": 1.88,
+      "xpa": 3.19,
+      "fg_pct": 0.902,
+      "xp_pct": 0.943,
+      "t_fga": 1.91,
       "lg_fga": 2.06,
       "wind_pct": 1.0
      }
@@ -1348,339 +1862,171 @@
    },
    "punters": {
     "home": {
-     "name": "B.Gillikin",
-     "full_name": "Blake Gillikin",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pgasxtghfviimlj55tn0",
+     "name": "M.Wishnowsky",
+     "full_name": "Mitch Wishnowsky",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iibrd4iyybnueibqf5e3",
      "team_games": 11,
      "new": false
     },
     "away": {
-     "name": "T.Way",
-     "full_name": "Tress Way",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u61eijcazx9o4lb0lwp3",
+     "name": "T.Doman",
+     "full_name": "Tommy Doman Jr.",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kqtedpbw8nmmvnp5vomj",
      "team_games": 10,
      "new": false
     }
    },
    "overrides_applied": [],
    "coaches": {
-    "home_hc": "Mike LaFleur",
-    "away_hc": "Dan Quinn",
-    "home_pc": "Mike LaFleur",
-    "away_pc": "David Blough",
-    "home_new_pc": true,
-    "away_new_pc": true,
-    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/cardinals/oslbhmncmtr07ff5mnwu.jpg",
-    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/commanders/gsrnytky7zjsvlxyk5gq.jpg",
-    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/cardinals/oslbhmncmtr07ff5mnwu.jpg",
-    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/commanders/p7huagfywwgrwcwsyfp5.jpg"
+    "home_hc": "Mike Vrabel",
+    "away_hc": "Joe Brady",
+    "home_pc": "Josh McDaniels",
+    "away_pc": "Joe Brady",
+    "home_new_pc": false,
+    "away_new_pc": false,
+    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_png/patriots/vyawltlzxdygn1ubmr7c.png",
+    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/bills/am3magndb9gofrw30jfk.jpg",
+    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_png/patriots/bidlnwaxv8yq9fmel75c.png",
+    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/bills/am3magndb9gofrw30jfk.jpg"
    }
   },
   {
-   "game_id": "2026_12_SEA_SF",
-   "gameday": "2026-11-29",
-   "gametime": "16:25",
-   "home": "SF",
-   "away": "SEA",
+   "game_id": "2026_13_HOU_PIT",
+   "gameday": "2026-12-06",
+   "gametime": "20:20",
+   "home": "PIT",
+   "away": "HOU",
    "roof": "outdoors",
-   "wind_mph": 14.9,
-   "wind_flag": 0,
+   "wind_mph": 15.6,
+   "wind_flag": 1,
    "lines": {
     "spread_line": -1.5,
-    "total_line": 40.5,
-    "home_tt": 19.5,
-    "away_tt": 21.0
+    "total_line": 37.5,
+    "home_tt": 18.0,
+    "away_tt": 19.5
    },
    "drive": {
     "home": {
-     "TD": 0.3012,
-     "FG": 0.1739,
-     "PUNT": 0.4128,
-     "OTHER": 0.1121
+     "TD": 0.213,
+     "FG": 0.2356,
+     "PUNT": 0.4371,
+     "OTHER": 0.1142
     },
     "away": {
-     "TD": 0.1985,
-     "FG": 0.193,
-     "PUNT": 0.4574,
-     "OTHER": 0.1511
+     "TD": 0.2291,
+     "FG": 0.2195,
+     "PUNT": 0.4081,
+     "OTHER": 0.1433
     }
    },
    "punts": {
     "home": {
-     "mean": 3.713,
-     "tt_slope": -0.0655,
+     "mean": 4.493,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 0.83,
-      "opp_f": 1.181,
+      "lg": 3.76,
+      "team_f": 1.069,
+      "opp_f": 1.087,
       "mean_tot": 44.7,
-      "tot_adj": 0.28,
-      "wind_adj": -0.0
+      "tot_adj": 0.48,
+      "wind_adj": -0.43
      }
     },
     "away": {
-     "mean": 3.701,
-     "tt_slope": -0.0655,
+     "mean": 4.25,
+     "tt_slope": -0.067,
      "why": {
-      "lg": 3.75,
-      "team_f": 1.0,
-      "opp_f": 0.901,
+      "lg": 3.76,
+      "team_f": 1.099,
+      "opp_f": 0.981,
       "mean_tot": 44.7,
-      "tot_adj": 0.28,
-      "wind_adj": -0.0
+      "tot_adj": 0.48,
+      "wind_adj": -0.43
      }
     },
-    "game_mean": 7.414
+    "game_mean": 8.743
    },
    "kickers": {
     "home": {
-     "name": "E.Pineiro",
-     "full_name": "Eddy Pineiro",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v3vtl2t4dfzkueanjfwc",
-     "team_games": 10,
+     "name": "C.Boswell",
+     "full_name": "Chris Boswell",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rxbnhvnfjmheuryvdmuf",
+     "team_games": 11,
      "new": false,
-     "mean": 6.511,
-     "tt_base": 19.5,
-     "tt_slope": 0.1214,
+     "mean": 6.64,
+     "tt_base": 18.0,
+     "tt_slope": 0.1293,
      "dist": {
-      "0": 0.0319,
-      "1": 0.0431,
-      "2": 0.0575,
-      "3": 0.0807,
-      "4": 0.1114,
-      "5": 0.1074,
-      "6": 0.1046,
-      "7": 0.1002,
-      "8": 0.0942,
-      "9": 0.0755,
-      "10": 0.0627,
-      "11": 0.0419,
-      "12": 0.0315,
-      "13": 0.02,
-      "14": 0.0152,
-      "15": 0.0132,
-      "16": 0.0044,
+      "0": 0.029,
+      "1": 0.0366,
+      "2": 0.0576,
+      "3": 0.0779,
+      "4": 0.1081,
+      "5": 0.1113,
+      "6": 0.1025,
+      "7": 0.101,
+      "8": 0.0954,
+      "9": 0.0775,
+      "10": 0.0676,
+      "11": 0.0405,
+      "12": 0.0354,
+      "13": 0.0207,
+      "14": 0.0159,
+      "15": 0.0127,
+      "16": 0.006,
       "17": 0.0024,
       "18": 0.0008,
       "19": 0.0004,
       "20": 0.0008
      },
      "why": {
-      "fga": 1.72,
-      "xpa": 2.28,
-      "fg_pct": 0.86,
-      "xp_pct": 0.912,
-      "t_fga": 1.79,
+      "fga": 2.07,
+      "xpa": 1.65,
+      "fg_pct": 0.853,
+      "xp_pct": 0.982,
+      "t_fga": 2.26,
       "lg_fga": 2.06,
-      "wind_pct": 1.0
+      "wind_pct": 0.95
      }
     },
     "away": {
-     "name": "J.Myers",
-     "full_name": "Jason Myers",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zcd7q9loflr0t5bsvzig",
-     "team_games": 10,
+     "name": "K.Fairbairn",
+     "full_name": "Ka'imi Fairbairn",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nbrs7doetqydf2rzhjjl",
+     "team_games": 11,
      "new": false,
-     "mean": 7.815,
-     "tt_base": 21.0,
-     "tt_slope": 0.1271,
+     "mean": 7.797,
+     "tt_base": 19.5,
+     "tt_slope": 0.1295,
      "dist": {
-      "0": 0.0064,
-      "1": 0.0204,
-      "2": 0.0308,
-      "3": 0.0527,
-      "4": 0.0767,
-      "5": 0.1018,
-      "6": 0.1166,
-      "7": 0.103,
-      "8": 0.1002,
-      "9": 0.0962,
-      "10": 0.0819,
-      "11": 0.0675,
-      "12": 0.0431,
-      "13": 0.0367,
-      "14": 0.0236,
-      "15": 0.0176,
-      "16": 0.012,
-      "17": 0.0068,
-      "18": 0.004,
+      "0": 0.0056,
+      "1": 0.0203,
+      "2": 0.0326,
+      "3": 0.0537,
+      "4": 0.0747,
+      "5": 0.1037,
+      "6": 0.1137,
+      "7": 0.1021,
+      "8": 0.1021,
+      "9": 0.0966,
+      "10": 0.0815,
+      "11": 0.0692,
+      "12": 0.0421,
+      "13": 0.0366,
+      "14": 0.0234,
+      "15": 0.0179,
+      "16": 0.0103,
+      "17": 0.0083,
+      "18": 0.0036,
       "19": 0.0008,
       "21": 0.0012
      },
      "why": {
-      "fga": 2.24,
-      "xpa": 2.19,
-      "fg_pct": 0.852,
-      "xp_pct": 0.956,
-      "t_fga": 2.2,
-      "lg_fga": 2.06,
-      "wind_pct": 1.0
-     }
-    }
-   },
-   "punters": {
-    "home": {
-     "name": "C.Waitman",
-     "full_name": "Corliss Waitman",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tob4qaxxwhpmnalutnk8",
-     "team_games": 9,
-     "new": false
-    },
-    "away": {
-     "name": "M.Dickson",
-     "full_name": "Michael Dickson",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/apjm64xahlm5hjmoxul7",
-     "team_games": 10,
-     "new": false
-    }
-   },
-   "overrides_applied": [],
-   "coaches": {
-    "home_hc": "Kyle Shanahan",
-    "away_hc": "Mike Macdonald",
-    "home_pc": "Kyle Shanahan",
-    "away_pc": "Brian Fleury",
-    "home_new_pc": false,
-    "away_new_pc": true,
-    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_png/49ers/zeksyg5a7ztaigmqtqxx.png",
-    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/seahawks/c9c4uivyfdcurorpmprs.jpg",
-    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_png/49ers/zeksyg5a7ztaigmqtqxx.png",
-    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/seahawks/ai7cmquf01lmkcvxjjco.jpg"
-   }
-  },
-  {
-   "game_id": "2026_12_LV_CLE",
-   "gameday": "2026-11-29",
-   "gametime": "20:20",
-   "home": "CLE",
-   "away": "LV",
-   "roof": "outdoors",
-   "wind_mph": 16.0,
-   "wind_flag": 1,
-   "lines": {
-    "spread_line": 5.5,
-    "total_line": 38.5,
-    "home_tt": 22.0,
-    "away_tt": 16.5
-   },
-   "drive": {
-    "home": {
-     "TD": 0.2226,
-     "FG": 0.1534,
-     "PUNT": 0.4861,
-     "OTHER": 0.138
-    },
-    "away": {
-     "TD": 0.2779,
-     "FG": 0.1855,
-     "PUNT": 0.4185,
-     "OTHER": 0.1182
-    }
-   },
-   "punts": {
-    "home": {
-     "mean": 4.771,
-     "tt_slope": -0.0655,
-     "why": {
-      "lg": 3.75,
-      "team_f": 1.242,
-      "opp_f": 0.955,
-      "mean_tot": 44.7,
-      "tot_adj": 0.41,
-      "wind_adj": -0.42
-     }
-    },
-    "away": {
-     "mean": 4.672,
-     "tt_slope": -0.0655,
-     "why": {
-      "lg": 3.75,
-      "team_f": 1.039,
-      "opp_f": 1.203,
-      "mean_tot": 44.7,
-      "tot_adj": 0.41,
-      "wind_adj": -0.42
-     }
-    },
-    "game_mean": 9.443
-   },
-   "kickers": {
-    "home": {
-     "name": "A.Szmyt",
-     "full_name": "Andre Szmyt",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tkah6glpysuyq2a54gts",
-     "team_games": 10,
-     "new": false,
-     "mean": 6.213,
-     "tt_base": 22.0,
-     "tt_slope": 0.1263,
-     "dist": {
-      "0": 0.0439,
-      "1": 0.0451,
-      "2": 0.0651,
-      "3": 0.0903,
-      "4": 0.1142,
-      "5": 0.1086,
-      "6": 0.1022,
-      "7": 0.097,
-      "8": 0.0899,
-      "9": 0.0751,
-      "10": 0.0499,
-      "11": 0.0375,
-      "12": 0.03,
-      "13": 0.0192,
-      "14": 0.0148,
-      "15": 0.0088,
-      "16": 0.0048,
-      "17": 0.0024,
-      "19": 0.0012
-     },
-     "why": {
-      "fga": 1.75,
-      "xpa": 1.96,
-      "fg_pct": 0.871,
-      "xp_pct": 0.951,
-      "t_fga": 2.01,
-      "lg_fga": 2.06,
-      "wind_pct": 0.95
-     }
-    },
-    "away": {
-     "name": "M.Gay",
-     "full_name": "Matt Gay",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/opglxpqmhu21eydoyvg2",
-     "team_games": 11,
-     "new": false,
-     "mean": 5.77,
-     "tt_base": 16.5,
-     "tt_slope": 0.131,
-     "dist": {
-      "0": 0.0611,
-      "1": 0.0535,
-      "2": 0.0763,
-      "3": 0.1014,
-      "4": 0.115,
-      "5": 0.1066,
-      "6": 0.0982,
-      "7": 0.0958,
-      "8": 0.0815,
-      "9": 0.0671,
-      "10": 0.0423,
-      "11": 0.0355,
-      "12": 0.024,
-      "13": 0.0176,
-      "14": 0.0116,
-      "15": 0.0072,
-      "16": 0.0032,
-      "17": 0.0008,
-      "19": 0.0012
-     },
-     "why": {
-      "fga": 1.82,
-      "xpa": 1.36,
-      "fg_pct": 0.852,
-      "xp_pct": 0.988,
-      "t_fga": 2.07,
+      "fga": 2.32,
+      "xpa": 1.88,
+      "fg_pct": 0.901,
+      "xp_pct": 0.982,
+      "t_fga": 2.46,
       "lg_fga": 2.06,
       "wind_pct": 0.95
      }
@@ -1688,32 +2034,32 @@
    },
    "punters": {
     "home": {
-     "name": "C.Bojorquez",
-     "full_name": "Corey Bojorquez",
-     "headshot": "https://static.www.nfl.com/image/private/f_auto,q_auto/league/eiuli9dmspe6d4cwwa00",
-     "team_games": 10,
+     "name": "C.Johnston",
+     "full_name": "Cameron Johnston",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ppcxjnntytozgd78mhzz",
+     "team_games": 11,
      "new": false
     },
     "away": {
-     "name": "A.Cole",
-     "full_name": "AJ Cole",
-     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t6ah2u0wptbb8n22tehr",
+     "name": "K.Kroeger",
+     "full_name": "Kai Kroeger",
+     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ja9ogixuptmwr0x89f0m",
      "team_games": 11,
      "new": false
     }
    },
    "overrides_applied": [],
    "coaches": {
-    "home_hc": "Todd Monken",
-    "away_hc": "Klint Kubiak",
-    "home_pc": "Todd Monken",
-    "away_pc": "Klint Kubiak",
+    "home_hc": "Mike McCarthy",
+    "away_hc": "DeMeco Ryans",
+    "home_pc": "Mike McCarthy",
+    "away_pc": "Nick Caley",
     "home_new_pc": true,
-    "away_new_pc": true,
-    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/browns/dapfplbazypojjh9s9qc.jpg",
-    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/raiders/cemhaxoqp1pajpx8yjp7.jpg",
-    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/browns/dapfplbazypojjh9s9qc.jpg",
-    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/raiders/cemhaxoqp1pajpx8yjp7.jpg"
+    "away_new_pc": false,
+    "home_hc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/steelers/zpjgzcniseurh5r1yr7o.jpg",
+    "away_hc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_png/texans/gzddlomivbtyuftuzrdi.png",
+    "home_pc_photo": "https://static.clubs.nfl.com/image/upload/t_headshot_desktop/f_auto/steelers/zpjgzcniseurh5r1yr7o.jpg",
+    "away_pc_photo": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_png/texans/mfe89ryblg2qawelwnfa.png"
    }
   }
  ]

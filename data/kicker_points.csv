@@ -2485,6 +2485,8 @@ game_id,season,week,posteam,kicker_player_name,fg_made,fg_att,xp_made,xp_att,poi
 2026_12_ATL_MIN,2026,12,MIN,W.Reichard,0,0,4,4,4,
 2026_12_BAL_HOU,2026,12,BAL,R.Patterson,3,4,2,2,11,31.0
 2026_12_BAL_HOU,2026,12,HOU,K.Fairbairn,4,5,2,2,14,57.0
+2026_12_CAR_TB,2026,12,CAR,R.Fitzgerald,1,1,5,5,8,21.0
+2026_12_CAR_TB,2026,12,TB,C.McLaughlin,0,2,2,2,2,
 2026_12_CHI_DET,2026,12,CHI,C.Santos,1,1,4,4,7,40.0
 2026_12_CHI_DET,2026,12,DET,J.Bates,2,2,3,4,9,40.0
 2026_12_DEN_PIT,2026,12,DEN,W.Lutz,1,2,0,0,3,44.0
@@ -2493,6 +2495,10 @@ game_id,season,week,posteam,kicker_player_name,fg_made,fg_att,xp_made,xp_att,poi
 2026_12_GB_LA,2026,12,LA,B.McManus,4,4,2,2,14,43.0
 2026_12_KC_BUF,2026,12,BUF,T.Bass,2,2,1,1,7,57.0
 2026_12_KC_BUF,2026,12,KC,H.Butker,1,2,1,1,4,26.0
+2026_12_LV_CLE,2026,12,CLE,A.Szmyt,2,2,1,1,7,48.0
+2026_12_LV_CLE,2026,12,LV,M.Gay,3,3,1,1,10,54.0
+2026_12_NE_LAC,2026,12,LAC,C.Dicker,1,1,1,1,4,28.0
+2026_12_NE_LAC,2026,12,NE,A.Borregales,0,0,5,5,5,
 2026_12_NO_CIN,2026,12,CIN,E.McPherson,2,2,1,2,7,54.0
 2026_12_NO_CIN,2026,12,NO,C.Smyth,1,1,0,0,3,22.0
 2026_12_NYG_IND,2026,12,IND,S.Shrader,3,3,3,3,12,49.0
@@ -2501,5 +2507,11 @@ game_id,season,week,posteam,kicker_player_name,fg_made,fg_att,xp_made,xp_att,poi
 2026_12_NYJ_MIA,2026,12,NYJ,J.Sanders,3,4,2,2,11,41.0
 2026_12_PHI_DAL,2026,12,DAL,B.Aubrey,1,2,5,5,8,59.0
 2026_12_PHI_DAL,2026,12,PHI,J.Elliott,2,2,3,3,9,59.0
+2026_12_SEA_SF,2026,12,SEA,J.Myers,1,1,2,2,5,43.0
+2026_12_SEA_SF,2026,12,SF,E.Pineiro,2,3,2,2,8,38.0
 2026_12_TEN_JAX,2026,12,JAX,C.Little,3,3,4,4,13,55.0
 2026_12_TEN_JAX,2026,12,TEN,J.Slye,2,3,2,2,8,42.0
+2026_12_WAS_ARI,2026,12,ARI,C.Ryland,1,1,2,2,5,28.0
+2026_12_WAS_ARI,2026,12,WAS,D.Stevens,2,3,3,3,9,53.0
+2026_13_KC_LA,2026,13,KC,J.Tucker,3,4,0,0,9,49.0
+2026_13_KC_LA,2026,13,LA,B.McManus,1,2,1,1,4,22.0

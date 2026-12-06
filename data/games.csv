@@ -1265,4 +1265,11 @@ game_id,season,week,game_date,home_team,away_team,home_coach,away_coach,roof,sur
 2026_12_SEA_SF,2026,12,2026-11-29,SF,SEA,Kyle Shanahan,Mike Macdonald,outdoors,,,,-1.5,40.5
 2026_12_TEN_JAX,2026,12,2026-11-29,JAX,TEN,Liam Coen,Robert Saleh,outdoors,,,,13.5,47.5
 2026_12_WAS_ARI,2026,12,2026-11-29,ARI,WAS,Mike LaFleur,Dan Quinn,open,,,,-6.0,41.5
+2026_13_CIN_CLE,2026,13,2026-12-06,CLE,CIN,Todd Monken,Zac Taylor,outdoors,grass,,,-7.0,39.5
+2026_13_DET_ATL,2026,13,2026-12-06,ATL,DET,Kevin Stefanski,Dan Campbell,closed,fieldturf,,,-6.5,54.5
+2026_13_GB_NO,2026,13,2026-12-06,NO,GB,Kellen Moore,Matt LaFleur,dome,sportturf,,,-6.5,44.5
+2026_13_JAX_CHI,2026,13,2026-12-06,CHI,JAX,Ben Johnson,Liam Coen,outdoors,grass,,,3.0,42.5
 2026_13_KC_LA,2026,13,2026-12-03,LA,KC,Sean McVay,Andy Reid,dome,,,,1.5,43.5
+2026_13_LAC_TB,2026,13,2026-12-06,TB,LAC,Todd Bowles,Jim Harbaugh,outdoors,grass,,,6.0,41.5
+2026_13_SF_NYG,2026,13,2026-12-06,NYG,SF,John Harbaugh,Kyle Shanahan,outdoors,fieldturf,,,-7.0,47.5
+2026_13_WAS_TEN,2026,13,2026-12-06,TEN,WAS,Robert Saleh,Dan Quinn,outdoors,grass,,,-3.5,41.5

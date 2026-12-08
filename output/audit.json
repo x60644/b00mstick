@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-02T09:50:15.108510",
+ "generated": "2026-12-08T22:51:22.421963",
  "weeks": [
   {
    "week": 1,
@@ -3540,6 +3540,290 @@
     "n": 20,
     "model_logloss": 1.1616,
     "naive_logloss": 1.1897
+   }
+  },
+  {
+   "week": 13,
+   "punts": {
+    "rows": [
+     {
+      "game": "DET @ ATL",
+      "model": 5.943,
+      "actual": 15,
+      "naive": 7.75
+     },
+     {
+      "game": "JAX @ CHI",
+      "model": 7.469,
+      "actual": 14,
+      "naive": 7.75
+     },
+     {
+      "game": "CIN @ CLE",
+      "model": 8.698,
+      "actual": 12,
+      "naive": 7.75
+     },
+     {
+      "game": "GB @ NO",
+      "model": 6.997,
+      "actual": 7,
+      "naive": 7.75
+     },
+     {
+      "game": "SF @ NYG",
+      "model": 6.434,
+      "actual": 4,
+      "naive": 7.75
+     },
+     {
+      "game": "LAC @ TB",
+      "model": 7.984,
+      "actual": 1,
+      "naive": 7.75
+     },
+     {
+      "game": "WAS @ TEN",
+      "model": 8.275,
+      "actual": 11,
+      "naive": 7.75
+     },
+     {
+      "game": "PHI @ ARI",
+      "model": 8.59,
+      "actual": 4,
+      "naive": 7.75
+     },
+     {
+      "game": "MIA @ DEN",
+      "model": 9.508,
+      "actual": 6,
+      "naive": 7.75
+     },
+     {
+      "game": "CAR @ MIN",
+      "model": 7.686,
+      "actual": 6,
+      "naive": 7.75
+     },
+     {
+      "game": "BUF @ NE",
+      "model": 6.949,
+      "actual": 4,
+      "naive": 7.75
+     },
+     {
+      "game": "HOU @ PIT",
+      "model": 8.835,
+      "actual": 6,
+      "naive": 7.75
+     }
+    ],
+    "model_mae": 3.884,
+    "naive_mae": 3.75
+   },
+   "kicks": {
+    "rows": [
+     {
+      "game": "DET @ ATL",
+      "team": "DET",
+      "kicker": "J.Bates",
+      "model": 8.552,
+      "actual": 8,
+      "naive": 7.32
+     },
+     {
+      "game": "DET @ ATL",
+      "team": "ATL",
+      "kicker": "J.Moody",
+      "model": 7.428,
+      "actual": 4,
+      "naive": 7.32
+     },
+     {
+      "game": "JAX @ CHI",
+      "team": "JAX",
+      "kicker": "C.Little",
+      "model": 7.744,
+      "actual": 3,
+      "naive": 7.32
+     },
+     {
+      "game": "JAX @ CHI",
+      "team": "CHI",
+      "kicker": "C.Santos",
+      "model": 7.625,
+      "actual": 9,
+      "naive": 7.32
+     },
+     {
+      "game": "CIN @ CLE",
+      "team": "CIN",
+      "kicker": "E.McPherson",
+      "model": 6.248,
+      "actual": 4,
+      "naive": 7.32
+     },
+     {
+      "game": "CIN @ CLE",
+      "team": "CLE",
+      "kicker": "A.Szmyt",
+      "model": 5.543,
+      "actual": 9,
+      "naive": 7.32
+     },
+     {
+      "game": "GB @ NO",
+      "team": "GB",
+      "kicker": "T.Smack",
+      "model": 7.677,
+      "actual": 15,
+      "naive": 7.32
+     },
+     {
+      "game": "GB @ NO",
+      "team": "NO",
+      "kicker": "C.Smyth",
+      "model": 6.858,
+      "actual": 8,
+      "naive": 7.32
+     },
+     {
+      "game": "SF @ NYG",
+      "team": "SF",
+      "kicker": "E.Pineiro",
+      "model": 7.538,
+      "actual": 9,
+      "naive": 7.32
+     },
+     {
+      "game": "SF @ NYG",
+      "team": "NYG",
+      "kicker": "D.Zvada",
+      "model": 6.521,
+      "actual": 5,
+      "naive": 7.32
+     },
+     {
+      "game": "LAC @ TB",
+      "team": "LAC",
+      "kicker": "C.Dicker",
+      "model": 7.635,
+      "actual": 12,
+      "naive": 7.32
+     },
+     {
+      "game": "LAC @ TB",
+      "team": "TB",
+      "kicker": "C.McLaughlin",
+      "model": 8.048,
+      "actual": 8,
+      "naive": 7.32
+     },
+     {
+      "game": "WAS @ TEN",
+      "team": "WAS",
+      "kicker": "D.Stevens",
+      "model": 7.759,
+      "actual": 8,
+      "naive": 7.32
+     },
+     {
+      "game": "WAS @ TEN",
+      "team": "TEN",
+      "kicker": "J.Slye",
+      "model": 6.533,
+      "actual": 9,
+      "naive": 7.32
+     },
+     {
+      "game": "PHI @ ARI",
+      "team": "PHI",
+      "kicker": "J.Elliott",
+      "model": 6.241,
+      "actual": 8,
+      "naive": 7.32
+     },
+     {
+      "game": "PHI @ ARI",
+      "team": "ARI",
+      "kicker": "C.Ryland",
+      "model": 6.673,
+      "actual": 15,
+      "naive": 7.32
+     },
+     {
+      "game": "MIA @ DEN",
+      "team": "MIA",
+      "kicker": "D.Carlson",
+      "model": 5.577,
+      "actual": 4,
+      "naive": 7.32
+     },
+     {
+      "game": "MIA @ DEN",
+      "team": "DEN",
+      "kicker": "W.Lutz",
+      "model": 7.89,
+      "actual": 11,
+      "naive": 7.32
+     },
+     {
+      "game": "CAR @ MIN",
+      "team": "CAR",
+      "kicker": "R.Fitzgerald",
+      "model": 6.18,
+      "actual": 3,
+      "naive": 7.32
+     },
+     {
+      "game": "CAR @ MIN",
+      "team": "MIN",
+      "kicker": "W.Reichard",
+      "model": 8.67,
+      "actual": 12,
+      "naive": 7.32
+     },
+     {
+      "game": "BUF @ NE",
+      "team": "BUF",
+      "kicker": "T.Bass",
+      "model": 8.092,
+      "actual": 6,
+      "naive": 7.32
+     },
+     {
+      "game": "BUF @ NE",
+      "team": "NE",
+      "kicker": "A.Borregales",
+      "model": 5.862,
+      "actual": 14,
+      "naive": 7.32
+     },
+     {
+      "game": "HOU @ PIT",
+      "team": "HOU",
+      "kicker": "K.Fairbairn",
+      "model": 7.789,
+      "actual": 4,
+      "naive": 7.32
+     },
+     {
+      "game": "HOU @ PIT",
+      "team": "PIT",
+      "kicker": "C.Boswell",
+      "model": 6.505,
+      "actual": 7,
+      "naive": 7.32
+     }
+    ],
+    "model_mae": 2.924,
+    "naive_mae": 2.962
+   },
+   "drive": {
+    "n": 24,
+    "model_logloss": 1.178,
+    "naive_logloss": 1.2133
    }
   }
  ]

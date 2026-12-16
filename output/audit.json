@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-08T22:51:22.421963",
+ "generated": "2026-12-16T05:25:27.885705",
  "weeks": [
   {
    "week": 1,
@@ -3824,6 +3824,312 @@
     "n": 24,
     "model_logloss": 1.178,
     "naive_logloss": 1.2133
+   }
+  },
+  {
+   "week": 14,
+   "punts": {
+    "rows": [
+     {
+      "game": "TB @ BAL",
+      "model": 7.572,
+      "actual": 8,
+      "naive": 7.74
+     },
+     {
+      "game": "NO @ CAR",
+      "model": 7.085,
+      "actual": 7,
+      "naive": 7.74
+     },
+     {
+      "game": "KC @ CIN",
+      "model": 6.057,
+      "actual": 3,
+      "naive": 7.74
+     },
+     {
+      "game": "ATL @ CLE",
+      "model": 10.334,
+      "actual": 5,
+      "naive": 7.74
+     },
+     {
+      "game": "TEN @ DET",
+      "model": 6.398,
+      "actual": 6,
+      "naive": 7.74
+     },
+     {
+      "game": "CHI @ MIA",
+      "model": 6.79,
+      "actual": 5,
+      "naive": 7.74
+     },
+     {
+      "game": "DEN @ NYJ",
+      "model": 9.815,
+      "actual": 12,
+      "naive": 7.74
+     },
+     {
+      "game": "IND @ PHI",
+      "model": 7.843,
+      "actual": 7,
+      "naive": 7.74
+     },
+     {
+      "game": "HOU @ WAS",
+      "model": 8.355,
+      "actual": 7,
+      "naive": 7.74
+     },
+     {
+      "game": "LAC @ LV",
+      "model": 7.66,
+      "actual": 2,
+      "naive": 7.74
+     },
+     {
+      "game": "NYG @ SEA",
+      "model": 9.138,
+      "actual": 6,
+      "naive": 7.74
+     },
+     {
+      "game": "LA @ SF",
+      "model": 5.586,
+      "actual": 6,
+      "naive": 7.74
+     },
+     {
+      "game": "BUF @ GB",
+      "model": 4.494,
+      "actual": 4,
+      "naive": 7.74
+     }
+    ],
+    "model_mae": 1.937,
+    "naive_mae": 2.435
+   },
+   "kicks": {
+    "rows": [
+     {
+      "game": "TB @ BAL",
+      "team": "TB",
+      "kicker": "C.McLaughlin",
+      "model": 7.444,
+      "actual": 3,
+      "naive": 7.32
+     },
+     {
+      "game": "TB @ BAL",
+      "team": "BAL",
+      "kicker": "R.Patterson",
+      "model": 7.567,
+      "actual": 6,
+      "naive": 7.32
+     },
+     {
+      "game": "NO @ CAR",
+      "team": "NO",
+      "kicker": "C.Smyth",
+      "model": 6.841,
+      "actual": 5,
+      "naive": 7.32
+     },
+     {
+      "game": "NO @ CAR",
+      "team": "CAR",
+      "kicker": "R.Fitzgerald",
+      "model": 6.948,
+      "actual": 10,
+      "naive": 7.32
+     },
+     {
+      "game": "KC @ CIN",
+      "team": "KC",
+      "kicker": "J.Tucker",
+      "model": 8.196,
+      "actual": 8,
+      "naive": 7.32
+     },
+     {
+      "game": "KC @ CIN",
+      "team": "CIN",
+      "kicker": "E.McPherson",
+      "model": 7.326,
+      "actual": 12,
+      "naive": 7.32
+     },
+     {
+      "game": "ATL @ CLE",
+      "team": "ATL",
+      "kicker": "J.Moody",
+      "model": 6.307,
+      "actual": 1,
+      "naive": 7.32
+     },
+     {
+      "game": "ATL @ CLE",
+      "team": "CLE",
+      "kicker": "A.Szmyt",
+      "model": 7.075,
+      "actual": 9,
+      "naive": 7.32
+     },
+     {
+      "game": "TEN @ DET",
+      "team": "TEN",
+      "kicker": "J.Slye",
+      "model": 6.894,
+      "actual": 6,
+      "naive": 7.32
+     },
+     {
+      "game": "TEN @ DET",
+      "team": "DET",
+      "kicker": "J.Bates",
+      "model": 8.648,
+      "actual": 7,
+      "naive": 7.32
+     },
+     {
+      "game": "CHI @ MIA",
+      "team": "CHI",
+      "kicker": "C.Santos",
+      "model": 7.54,
+      "actual": 11,
+      "naive": 7.32
+     },
+     {
+      "game": "CHI @ MIA",
+      "team": "MIA",
+      "kicker": "D.Carlson",
+      "model": 4.874,
+      "actual": 11,
+      "naive": 7.32
+     },
+     {
+      "game": "DEN @ NYJ",
+      "team": "DEN",
+      "kicker": "W.Lutz",
+      "model": 7.597,
+      "actual": 10,
+      "naive": 7.32
+     },
+     {
+      "game": "DEN @ NYJ",
+      "team": "NYJ",
+      "kicker": "J.Sanders",
+      "model": 8.076,
+      "actual": 16,
+      "naive": 7.32
+     },
+     {
+      "game": "IND @ PHI",
+      "team": "IND",
+      "kicker": "S.Shrader",
+      "model": 7.97,
+      "actual": 9,
+      "naive": 7.32
+     },
+     {
+      "game": "IND @ PHI",
+      "team": "PHI",
+      "kicker": "J.Elliott",
+      "model": 6.424,
+      "actual": null,
+      "naive": 7.32
+     },
+     {
+      "game": "HOU @ WAS",
+      "team": "HOU",
+      "kicker": "K.Fairbairn",
+      "model": 9.402,
+      "actual": 13,
+      "naive": 7.32
+     },
+     {
+      "game": "HOU @ WAS",
+      "team": "WAS",
+      "kicker": "D.Stevens",
+      "model": 7.645,
+      "actual": 10,
+      "naive": 7.32
+     },
+     {
+      "game": "LAC @ LV",
+      "team": "LAC",
+      "kicker": "C.Dicker",
+      "model": 7.807,
+      "actual": 5,
+      "naive": 7.32
+     },
+     {
+      "game": "LAC @ LV",
+      "team": "LV",
+      "kicker": "M.Gay",
+      "model": 7.911,
+      "actual": 12,
+      "naive": 7.32
+     },
+     {
+      "game": "NYG @ SEA",
+      "team": "NYG",
+      "kicker": "D.Zvada",
+      "model": 5.773,
+      "actual": 4,
+      "naive": 7.32
+     },
+     {
+      "game": "NYG @ SEA",
+      "team": "SEA",
+      "kicker": "J.Myers",
+      "model": 8.221,
+      "actual": 8,
+      "naive": 7.32
+     },
+     {
+      "game": "LA @ SF",
+      "team": "LA",
+      "kicker": "B.McManus",
+      "model": 6.983,
+      "actual": 12,
+      "naive": 7.32
+     },
+     {
+      "game": "LA @ SF",
+      "team": "SF",
+      "kicker": "E.Pineiro",
+      "model": 7.392,
+      "actual": 9,
+      "naive": 7.32
+     },
+     {
+      "game": "BUF @ GB",
+      "team": "BUF",
+      "kicker": "T.Bass",
+      "model": 6.989,
+      "actual": 4,
+      "naive": 7.32
+     },
+     {
+      "game": "BUF @ GB",
+      "team": "GB",
+      "kicker": "T.Smack",
+      "model": 6.645,
+      "actual": 7,
+      "naive": 7.32
+     }
+    ],
+    "model_mae": 2.852,
+    "naive_mae": 3.016
+   },
+   "drive": {
+    "n": 26,
+    "model_logloss": 1.2088,
+    "naive_logloss": 1.2571
    }
   }
  ]

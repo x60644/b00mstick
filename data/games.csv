@@ -1280,7 +1280,7 @@ game_id,season,week,game_date,home_team,away_team,home_coach,away_coach,roof,sur
 2026_13_SF_NYG,2026,13,2026-12-06,NYG,SF,John Harbaugh,Kyle Shanahan,outdoors,,,,-7.0,47.5
 2026_13_WAS_TEN,2026,13,2026-12-06,TEN,WAS,Robert Saleh,Dan Quinn,outdoors,,,,-3.5,41.5
 2026_14_ATL_CLE,2026,14,2026-12-13,CLE,ATL,Todd Monken,Kevin Stefanski,outdoors,,,,3.5,37.5
-2026_14_BUF_GB,2026,14,2026-12-13,GB,BUF,Matt LaFleur,Joe Brady,outdoors,grass,,,-2.5,51.5
+2026_14_BUF_GB,2026,14,2026-12-13,GB,BUF,Matt LaFleur,Joe Brady,outdoors,,,,-2.5,51.5
 2026_14_CHI_MIA,2026,14,2026-12-13,MIA,CHI,Jeff Hafley,Ben Johnson,outdoors,,,,-16.5,39.5
 2026_14_DEN_NYJ,2026,14,2026-12-13,NYJ,DEN,Aaron Glenn,Sean Payton,outdoors,,,,-3.0,43.5
 2026_14_HOU_WAS,2026,14,2026-12-13,WAS,HOU,Dan Quinn,DeMeco Ryans,outdoors,,,,-3.0,44.5
@@ -1291,5 +1291,7 @@ game_id,season,week,game_date,home_team,away_team,home_coach,away_coach,roof,sur
 2026_14_MIN_NE,2026,14,2026-12-10,NE,MIN,Mike Vrabel,Kevin O'Connell,outdoors,,,,-4.5,39.5
 2026_14_NO_CAR,2026,14,2026-12-13,CAR,NO,Dave Canales,Kellen Moore,outdoors,,,,6.0,45.5
 2026_14_NYG_SEA,2026,14,2026-12-13,SEA,NYG,Mike Macdonald,John Harbaugh,outdoors,,,,9.5,39.5
+2026_14_PIT_JAX,2026,14,2026-12-14,JAX,PIT,Liam Coen,Mike McCarthy,outdoors,,,,5.5,37.5
 2026_14_TB_BAL,2026,14,2026-12-13,BAL,TB,Jesse Minter,Todd Bowles,outdoors,,,,2.5,43.5
 2026_14_TEN_DET,2026,14,2026-12-13,DET,TEN,Dan Campbell,Robert Saleh,dome,,,,9.5,53.5
+2026_15_SF_LAC,2026,15,2026-12-17,LAC,SF,Jim Harbaugh,Kyle Shanahan,dome,,,,-9.5,50.5

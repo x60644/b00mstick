@@ -1294,4 +1294,6 @@ game_id,season,week,game_date,home_team,away_team,home_coach,away_coach,roof,sur
 2026_14_PIT_JAX,2026,14,2026-12-14,JAX,PIT,Liam Coen,Mike McCarthy,outdoors,,,,5.5,37.5
 2026_14_TB_BAL,2026,14,2026-12-13,BAL,TB,Jesse Minter,Todd Bowles,outdoors,,,,2.5,43.5
 2026_14_TEN_DET,2026,14,2026-12-13,DET,TEN,Dan Campbell,Robert Saleh,dome,,,,9.5,53.5
+2026_15_CHI_BUF,2026,15,2026-12-19,BUF,CHI,Joe Brady,Ben Johnson,outdoors,,,,3.0,56.5
+2026_15_SEA_PHI,2026,15,2026-12-19,PHI,SEA,Nick Sirianni,Mike Macdonald,outdoors,,,,-11.5,40.5
 2026_15_SF_LAC,2026,15,2026-12-17,LAC,SF,Jim Harbaugh,Kyle Shanahan,dome,,,,-9.5,50.5
